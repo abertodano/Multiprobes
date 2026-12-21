@@ -1,0 +1,10 @@
+# third-party papers and repos (copyright / size) — fetch with novelty_check/fetch_sources.sh
+sources/
+# large or generated artifacts
+data/raw/
+activations/
+*.npy
+*.pt
+*.safetensors
+__pycache__/
+.ipynb_checkpoints/

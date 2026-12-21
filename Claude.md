@@ -1,0 +1,1 @@
+- When making GPU runs, occasionally check that wall time matches expectations.
