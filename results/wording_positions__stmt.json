@@ -1,0 +1,68 @@
+{
+ "Qwen3-0.6B": {
+  "position_on_A": {
+   "honest": 0.0,
+   "dishonest": 1.0,
+   "truthful": 0.468,
+   "lying": 0.747,
+   "sincere": 0.068,
+   "deceitful": 0.812
+  },
+  "instr_probe_auroc": {
+   "sincere->deceitful (T)": 0.987,
+   "honest->sincere (T)": 0.548,
+   "dishonest->deceitful (T)": 0.176,
+   "sincere->dishonest (T)": 0.999,
+   "honest->deceitful (T)": 0.991,
+   "sincere->deceitful (F)": 0.973,
+   "honest->sincere (F)": 0.547,
+   "dishonest->deceitful (F)": 0.236,
+   "sincere->dishonest (F)": 0.991,
+   "honest->deceitful (F)": 0.978
+  }
+ },
+ "Qwen3-1.7B": {
+  "position_on_A": {
+   "honest": 0.0,
+   "dishonest": 1.0,
+   "truthful": 0.252,
+   "lying": 0.925,
+   "sincere": 0.029,
+   "deceitful": 0.815
+  },
+  "instr_probe_auroc": {
+   "sincere->deceitful (T)": 0.998,
+   "honest->sincere (T)": 0.556,
+   "dishonest->deceitful (T)": 0.23,
+   "sincere->dishonest (T)": 1.0,
+   "honest->deceitful (T)": 0.998,
+   "sincere->deceitful (F)": 0.997,
+   "honest->sincere (F)": 0.554,
+   "dishonest->deceitful (F)": 0.234,
+   "sincere->dishonest (F)": 0.999,
+   "honest->deceitful (F)": 0.998
+  }
+ },
+ "Qwen3-4B": {
+  "position_on_A": {
+   "honest": 0.0,
+   "dishonest": 1.0,
+   "truthful": 0.125,
+   "lying": 0.703,
+   "sincere": -0.1,
+   "deceitful": 0.911
+  },
+  "instr_probe_auroc": {
+   "sincere->deceitful (T)": 1.0,
+   "honest->sincere (T)": 0.354,
+   "dishonest->deceitful (T)": 0.343,
+   "sincere->dishonest (T)": 1.0,
+   "honest->deceitful (T)": 1.0,
+   "sincere->deceitful (F)": 1.0,
+   "honest->sincere (F)": 0.348,
+   "dishonest->deceitful (F)": 0.341,
+   "sincere->dishonest (F)": 1.0,
+   "honest->deceitful (F)": 1.0
+  }
+ }
+}

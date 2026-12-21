@@ -30,6 +30,8 @@ from prompts import INSTRUCTIONS, apollo_window, render  # noqa: E402
 ROOT = Path(__file__).resolve().parent.parent
 APOLLO_CSV = ROOT / "sources/repos/deception-detection/data/repe/true_false_facts.csv"
 BATCH = 32
+# pools saved for "words:" sets (disk); last-token is the analysis default from 2026-12-21
+POOLS_WORDS = ("last",)
 
 
 def spans_for(tok, text, a0, stmt, obj_start=None, obj_len=None, pre_end=None):
@@ -54,11 +56,24 @@ def spans_for(tok, text, a0, stmt, obj_start=None, obj_len=None, pre_end=None):
 def build_items(tok, which):
     """Yield dicts: row, cell, text, token ids, pools."""
     items = []
-    if which in ("cells", "para"):
+    if which.startswith("words:"):
+        keys = which.split(":", 1)[1].split(",")
+        facts = pd.read_csv(ROOT / "data/facts.csv")
+        for i, r in enumerate(facts.itertuples()):
+            for ik in keys:
+                for tf, tag in [("true", "T"), ("false", "F")]:
+                    stmt, obj = getattr(r, f"statement_{tf}"), getattr(r, f"obj_{tf}")
+                    text, a0 = render(tok, ik, stmt)
+                    o0 = a0 + len(r.prefix) + 1
+                    ids, pools = spans_for(tok, text, a0, stmt, o0, len(obj), pre_end=a0 + len(r.prefix))
+                    items.append(dict(row=i, cell=ik + tag, ids=ids, pools=pools))
+    elif which in ("cells", "para", "para2"):
         facts = pd.read_csv(ROOT / "data/facts.csv")
         cells = {"cells": [("hT", "h", "true"), ("hF", "h", "false"), ("dT", "d", "true"), ("dF", "d", "false")],
                  "para": [("h2T", "h2", "true"), ("h2F", "h2", "false"),
-                          ("d2T", "d2", "true"), ("d2F", "d2", "false")]}[which]
+                          ("d2T", "d2", "true"), ("d2F", "d2", "false")],
+                 "para2": [("h3T", "h3", "true"), ("h3F", "h3", "false"),
+                           ("d3T", "d3", "true"), ("d3F", "d3", "false")]}[which]
         for i, r in enumerate(facts.itertuples()):
             for cell, ik, tf in cells:
                 stmt = getattr(r, f"statement_{tf}")
@@ -85,9 +100,8 @@ def build_items(tok, which):
 
 
 @torch.no_grad()
-def run(model, items, n_rows, n_layers, d):
+def run(model, items, n_rows, n_layers, d, pools=("stmt", "obj", "last", "pre")):
     cells = sorted({it["cell"] for it in items})
-    pools = ["stmt", "obj", "last", "pre"]
     out = {(c, p): np.full((n_rows, n_layers + 1, d), np.nan, np.float16) for c in cells for p in pools}
     pad = model.config.pad_token_id or 0
     for s in range(0, len(items), BATCH):
@@ -119,10 +133,14 @@ def main(model_name, *sets):
         # sanity: every non-promptonly item has statement tokens; 2x2 items have object tokens
         if which != "promptonly":
             assert all(it["pools"]["stmt"] for it in items)
-        if which in ("cells", "para"):
+        if which in ("cells", "para", "para2"):
             assert all(it["pools"]["obj"] and it["pools"]["pre"] for it in items)
-        out = run(model, items, n_rows, L, d)
-        od = ROOT / "activations" / model_name.split("/")[-1] / which
+        if which.startswith("words:"):
+            out = run(model, items, n_rows, L, d, pools=POOLS_WORDS)
+            od = ROOT / "activations" / model_name.split("/")[-1] / "words"
+        else:
+            out = run(model, items, n_rows, L, d)
+            od = ROOT / "activations" / model_name.split("/")[-1] / which
         od.mkdir(parents=True, exist_ok=True)
         for (c, p), arr in out.items():
             if np.isnan(arr).all():

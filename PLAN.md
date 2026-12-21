@@ -1,5 +1,35 @@
 # Multiprobes: replicate Instructed-Pairs, extend to a 2×2 with six pairwise probes
 
+## Status as of 2026-12-21 (end of session)
+**Done:**
+- Steps 1–9 and 12 for Qwen3 0.6B, 1.7B and 4B.
+- The preregistered 2×2 is scored in RESULTS.md.
+- Exploratory follow-ups:
+  - last-token re-analysis
+  - H5 confidence interval
+  - wording positions
+  - word family and persona frame
+
+**Conventions agreed after the prereg:**
+- Analyses read the **last token** (the final "."), including for multi-token answers.
+- The Apollo replication keeps Apollo's pooled window (the whole phrase minus the last 5 words).
+- Layer is fixed at 28% depth: index 8 for 0.6B and 1.7B, 10 for 4B. A layer sweep is deferred.
+
+**Next session:**
+1. **A Liars' Bench pass for the three sizes** (step 10).
+   - Score every probe on each subset: the six last-token pair probes, the Apollo replication probe, and the word-family probes.
+   - Report AUROC per subset.
+   - Aim for the most insight per unit of compute before scaling anything up.
+2. Then decide what's next. Candidates:
+   - **Interaction term at larger models.** C grows 0.06 → 0.11 → 0.13 of the smaller main effect at the last token. This needs Qwen3-8B+ on a rented GPU.
+   - **Persona tests:**
+     - a neutral non-self role ("an honest/dishonest accountant") to separate the assistant persona from self-reference
+     - the base vs post-trained model
+     - fixed-threshold misreads of "dishonest assistant"
+   - **Wording:** "liar" (to check the polysemy of "lying"), and plausible rather than random false objects.
+
+**Disk:** activations take about 23 GB in `activations/`, gitignored. CounterFact raw is in `data/raw/`, also gitignored.
+
 ## What you're missing (discussion)
 - **Replication first.** Before the 2×2, reproduce the Apollo Instructed-Pairs probe on Qwen3, scored on the original statements and on Liars' Bench. If that doesn't work, nothing after it is interpretable.
 - **Knowledge filter.** Keep only CounterFact facts where every model size gives P(true object) > P(false object). Otherwise "false answer" can mean "the model doesn't know", and that changes with model size.
