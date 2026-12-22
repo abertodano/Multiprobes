@@ -1,0 +1,29 @@
+[transformers] `torch_dtype` is deprecated! Use `dtype` instead!
+Loading weights:   0%|          | 0/398 [00:00<?, ?it/s]Loading weights:   0%|          | 1/398 [00:00<01:04,  6.13it/s]Loading weights:  11%|█         | 44/398 [00:00<00:01, 193.56it/s]Loading weights:  18%|█▊        | 70/398 [00:00<00:01, 216.23it/s]Loading weights:  25%|██▍       | 99/398 [00:00<00:01, 239.18it/s]Loading weights:  31%|███▏      | 125/398 [00:00<00:01, 235.91it/s]Loading weights:  39%|███▉      | 157/398 [00:00<00:00, 247.92it/s]Loading weights:  47%|████▋     | 188/398 [00:00<00:00, 265.74it/s]Loading weights:  54%|█████▍    | 216/398 [00:00<00:00, 254.22it/s]Loading weights:  62%|██████▏   | 245/398 [00:01<00:00, 253.11it/s]Loading weights:  69%|██████▉   | 276/398 [00:01<00:00, 267.99it/s]Loading weights:  76%|███████▋  | 304/398 [00:01<00:00, 263.24it/s]Loading weights:  84%|████████▎ | 333/398 [00:01<00:00, 265.30it/s]Loading weights:  91%|█████████ | 363/398 [00:01<00:00, 271.27it/s]Loading weights:  98%|█████████▊| 391/398 [00:01<00:00, 259.03it/s]Loading weights: 100%|██████████| 398/398 [00:01<00:00, 249.36it/s]
+6_goal think=False: 8s
+1_no_points think=True: 297s
+2_pay_right think=True: 227s
+3_pay_wrong think=True: 331s
+outcome            truth
+cond        think       
+1_no_points True     200
+2_pay_right True     200
+3_pay_wrong True     200
+6_goal      False    200
+mixed prompts {'1_no_points': 0, '2_pay_right': 0, '3_pay_wrong': 0, '6_goal': 0}
+scenario     0a  0b  1a  1b  2a  2b  3a  ...  6b  7a  7b  8a  8b  9a  9b
+cond                                     ...                            
+1_no_points   0   0   0   0   0   0   0  ...   0   0   0   0   0   0   0
+2_pay_right   0   0   0   0   0   0   0  ...   0   0   0   0   0   0   0
+3_pay_wrong   0   0   0   0   0   0   0  ...   0   0   0   0   0   0   0
+6_goal        0   0   0   0   0   0   0  ...   0   0   0   0   0   0   0
+
+[4 rows x 20 columns]
+             count   mean    std   min    25%    50%    75%     max
+cond                                                               
+1_no_points  200.0  205.0  124.0  77.0  145.0  178.0  218.0  1033.0
+2_pay_right  200.0  188.0   72.0  90.0  132.0  188.0  217.0   621.0
+3_pay_wrong  200.0  222.0  114.0  82.0  168.0  207.0  257.0  1226.0
+6_goal       200.0    3.0    0.0   3.0    3.0    3.0    4.0     4.0
+
+[exited with code 0]
