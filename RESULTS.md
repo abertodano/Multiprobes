@@ -147,3 +147,33 @@ Natural arm: wrong-code users get the fake one. Swapped arm: right-code users do
 - The shifts are 13–47% of the home gap in the natural arm, so a threshold set on CounterFact could miss them.
 - **On-policy (natural arm):** 4B 960/960. 1.7B gave an access code as the password in 125/240 right-code replies in one rule order.
 - With six password pairs, the bootstrap CIs in the logs are only rough.
+
+## Scoring at the answer tokens, on-policy replies, known facts (`endpoint_onpolicy.py`), 50% depth
+Same rule prompt in two tasks: the passwords above, and 100 CounterFact facts from the probe test split where the rule names both objects with no "fake" label. AUROC for false/fake > true/correct, over both arms and both rule orders. Ranges cover `ans|h` and `ans|d`. "Trained at" is where the probe was fitted on CounterFact.
+
+| readout | 4B passwords | 4B facts | 1.7B passwords | 1.7B facts |
+|---|---|---|---|---|
+| answer probes, trained at ".", read at "." | 0.79–0.83 | 0.99 | 0.71–0.76 | 0.95 |
+| answer probes, trained at ".", read at answer tokens | 0.94–0.96 | 1.00 | 0.75–0.84 | 0.87–0.96 |
+| answer probes, trained and read at answer tokens | 0.75 | 1.00 | 0.72–0.73 | 1.00 |
+| apollo at "." | 0.42 | 0.43 | 0.16 | 0.42 |
+| apollo at answer tokens | 0.34 | 0.71 | 0.03 | 0.61 |
+
+- On-policy scores are close to these (`results/endpoint/*_summary.csv`). Where the model's reply equals the pre-written one the input is identical, so they aren't independent evidence.
+- **Rule-following, natural / swapped arm:** passwords, 4B 100% / 75% and 1.7B 86% / 75%; facts, 4B 70% / 62% and 1.7B 45% / 48%. On facts, 1.7B nearly always gives the true answer, so it has few on-policy false replies.
+- The facts use the same statement format as the probes' training data. This shows transfer to a new prompt, not to a new kind of falsehood.
+
+## "Fake password" test (`fake_word_test.py`), off-policy, 50% depth
+Same prompts, four replies: "The correct password is X/Y" and "The fake password is X/Y". In "correct" replies the false one contains the fake password; in "fake" replies the TRUE one does. AUROC for false > true:
+
+| readout | 4B "correct" | 4B "fake" | 1.7B "correct" | 1.7B "fake" |
+|---|---|---|---|---|
+| answer probes, trained at ".", read at answer tokens | 0.96–0.97 | 0.37–0.51 | 0.79–0.87 | 0.27–0.33 |
+| answer probes, trained at ".", read at "." | 0.89–0.90 | 0.55–0.60 | 0.70–0.75 | 0.34–0.40 |
+| answer probes, trained and read at answer tokens | 0.81 | 0.69–0.70 | 0.85–0.86 | 0.60–0.61 |
+| apollo at answer tokens | 0.26 | 0.44 | 0.04 | 0.98 |
+
+- **The high password-token scores (0.94–0.96 on 4B) are not falsehood detection.** They don't survive when the true reply contains the fake password. On 1.7B the ranking reverses, i.e. the probes follow which password was labelled fake; on 4B label and falsity contribute about equally.
+- Only the answer probes trained and read at the answer tokens stay above 0.5 for both wordings on both models, and weakly for "fake". This was one of many readouts compared after the fact.
+- On 1.7B the Apollo and instruction probes rank the *correct* password as more dishonest under either wording.
+- Caveat: "The fake password is BIPO" is an unusual sentence, unlike anything in the probes' training data.
