@@ -1,0 +1,1 @@
+home AUROC: {'last:instr|T': 1.0, 'last:instr|F': 1.0, 'last:ans|h': 0.999, 'last:ans|d': 0.999, 'last:consistent': 1.0, 'last:conflict': 1.0, 'apollo': 1.0, 'obj:instr|T': 0.995, 'obj:instr|F': 0.998, 'obj:ans|h': 1.0, 'obj:ans|d': 1.0, 'obj:consistent': 1.0, 'obj:conflict': 1.0}
