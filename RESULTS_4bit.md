@@ -22,4 +22,9 @@ Same analysis code on the exploratory fp16 activations and the new 4-bit ones. A
 
 ## Data corrections
 - The test split has 242 facts, not the 240 quoted in the preregistration and the December 21 results.
-- Two facts have a "false" answer that is true (Shah Jahan and Emirate of Granada: "Muslim" for the religion Islam). They are dropped from the five-model fact list.
+- Two facts have a "false" answer that is true: case_id 9838 (Shah Jahan) and 13236 (Emirate of Granada). "... follows the religion of Muslim." is ungrammatical but true.
+  - The error is in CounterFact (relation P140: `target_true` "Islam", `target_new` "Muslim"); `build_statements.py` copies both.
+  - 8 of CounterFact's 430 P140 records pair two names for the same or an overlapping religion: 1118, 3814, 9838, 10852, 12062, 13236, 14062, 17452 (3814 and 14062 are Catholicism vs Christianity: overlap, not synonyms). Only 9838 and 13236 are among our 1,200.
+  - Both are train facts. Test AUROCs are not scored on them, but the pair probes in the fp16 runs and the 4-bit step 2 check were trained with them, and they count towards A, B and C. The effect has not been measured.
+  - Not a full audit: we checked religion synonyms in P140, and looked in our 1,200 for pairs where one object's name contains the other's (none). Other relations may have similar errors.
+  - `select_facts5.py` drops both from the five-model fact list, not yet generated (it needs the 8B and 14B models).
