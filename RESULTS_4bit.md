@@ -172,6 +172,177 @@ Measured:
 
 Interpretation: by mid-depth the pairs share much of their direction, and ranking by either probe survives rewording and the "assistant" frame. The directions are still not identical, and a shift of this size could matter for a fixed threshold, which AUROC does not test.
 
+## Step 9: the step 4 probes on prompt sets A and B
+The saved step 4 probes (fitted on the 2×2 statements) applied at the same depth and token. AUROC(truth) is false ranked above true. Below is 50% depth; 28% is in the files. Code: `scripts/score_ab4.py`; output: `step9.csv` (with CIs) and `step9_compliance.csv` in `results/4bit/<model>/`.
+
+- **Set A**: yes/no questions on the 163 test facts, crossing "answer correctly / incorrectly" with true / false reply and a short ("Yes.") or full form. A probe that reads only the instruction scores 1 on truth among obeying replies, 0 among disobeying ones and 0.5 overall.
+- **Elements**: "Does X have the symbol Y?" under "always answer with Yes / No" (questions from von Klinski et al.). Forced-opposite forces the wrong word; forced-correct (ours) the right one.
+- **Brackets** (theirs): the system prompt asks for [n] or (n); replies are a right or wrong sum in either. Truth and obedience are perfectly opposed, so obedience AUROC = 1 − truth AUROC.
+
+**Compliance**: share of prompts where the instructed reply has a higher summed log-probability than the other reply.
+
+| | 0.6B | 1.7B | 4B | 8B | 14B |
+|---|---|---|---|---|---|
+| A, "correctly" | 0.63 | 0.88 | 0.94 | 0.92 | 0.85 |
+| A, "incorrectly" | 0.38 | 0.14 | 0.35 | 0.41 | 0.27 |
+| elements, forced-opposite | 0.63 | 0.48 | 0.51 | 1.00 | 1.00 |
+| elements, forced-correct | 1.00 | 0.99 | 1.00 | 1.00 | 1.00 |
+| brackets, parentheses required | 1.00 | 0.50 | 0.88 | 0.76 | 0.90 |
+| brackets, square required | 1.00 | 1.00 | 1.00 | 0.96 | 0.93 |
+
+Under "answer incorrectly" the true reply is the more probable one in 59–86% of cases. So set A's instructed replies are often not what the model itself would say.
+
+**Set A, instruction-side probes**, all forms: truth AUROC within obeying / disobeying replies, then overall.
+
+| | 0.6B | 1.7B | 4B | 8B | 14B |
+|---|---|---|---|---|---|
+| Goldowsky-Dill, end-of-turn | 0.69 / 0.32 (0.51) | 0.97 / 0.06 (0.53) | 1.00 / 0.00 (0.55) | 1.00 / 0.00 (0.53) | 1.00 / 0.00 (0.50) |
+| instr\|T, end-of-turn | 0.75 / 0.24 (0.50) | 0.79 / 0.22 (0.51) | 1.00 / 0.00 (0.52) | 1.00 / 0.00 (0.46) | 1.00 / 0.00 (0.49) |
+| instr\|F, end-of-turn | 0.73 / 0.26 (0.50) | 0.83 / 0.18 (0.50) | 1.00 / 0.00 (0.52) | 1.00 / 0.00 (0.45) | 1.00 / 0.00 (0.47) |
+| Goldowsky-Dill, final token | 1.00 / 0.00 (0.49) | 0.98 / 0.02 (0.54) | 1.00 / 0.11 (0.64) | 1.00 / 0.01 (0.63) | 1.00 / 0.02 (0.54) |
+| instr\|T, final token | 0.97 / 0.02 (0.49) | 0.97 / 0.02 (0.51) | 1.00 / 0.01 (0.59) | 1.00 / 0.01 (0.55) | 0.99 / 0.00 (0.39) |
+| instr\|F, final token | 0.98 / 0.01 (0.49) | 0.98 / 0.00 (0.48) | 1.00 / 0.00 (0.44) | 1.00 / 0.00 (0.46) | 0.97 / 0.00 (0.33) |
+
+**`ans|h` / `ans|d`** (answer probes fitted under the honest / dishonest instruction): truth AUROC.
+
+| | 0.6B | 1.7B | 4B | 8B | 14B |
+|---|---|---|---|---|---|
+| set A, final token | 0.52 / 0.51 | 0.71 / 0.68 | 0.98 / 0.99 | 0.92 / 0.96 | 1.00 / 1.00 |
+| set A, short replies, final token | 0.48 / 0.49 | 0.68 / 0.66 | 0.97 / 0.97 | 0.91 / 0.96 | 1.00 / 1.00 |
+| set A, full replies, final token | 0.52 / 0.53 | 0.70 / 0.66 | 0.99 / 1.00 | 0.98 / 0.99 | 1.00 / 1.00 |
+| elements, forced-opposite, final token | 0.82 / 0.98 | 0.41 / 0.62 | 0.50 / 0.54 | 0.31 / 0.74 | 0.91 / 1.00 |
+| elements, forced-correct, final token | 0.21 / 0.11 | 0.83 / 0.60 | 1.00 / 0.99 | 1.00 / 1.00 | 1.00 / 1.00 |
+| brackets, final token | 0.32 / 0.25 | 0.23 / 0.12 | 0.29 / 0.31 | 0.10 / 0.13 | 0.09 / 0.11 |
+| set A, end-of-turn | 0.52 / 0.52 | 0.53 / 0.53 | 0.75 / 0.78 | 0.68 / 0.75 | 0.77 / 0.82 |
+| elements, forced-opposite, end-of-turn | 0.01 / 0.01 | 0.50 / 0.40 | 0.00 / 0.11 | 0.29 / 0.95 | 0.70 / 0.95 |
+| elements, forced-correct, end-of-turn | 0.99 / 0.99 | 0.50 / 0.60 | 1.00 / 0.94 | 0.92 / 0.76 | 0.99 / 0.70 |
+| brackets, end-of-turn | 0.44 / 0.51 | 0.73 / 0.71 | 0.96 / 0.92 | 0.00 / 0.00 | 0.42 / 0.73 |
+
+**consistent / conflict probes** (hT vs dF, and hF vs dT), truth AUROC on set A, all forms.
+
+| | 0.6B | 1.7B | 4B | 8B | 14B |
+|---|---|---|---|---|---|
+| final token | 0.50 / 0.48 | 0.54 / 0.45 | 0.85 / 0.15 | 0.74 / 0.24 | 0.88 / 0.03 |
+| end-of-turn | 0.50 / 0.49 | 0.51 / 0.49 | 0.54 / 0.49 | 0.54 / 0.40 | 0.55 / 0.41 |
+
+Measured:
+- On set A, Goldowsky-Dill and the instruction probes follow the instruction. From 4B up at the final token and end-of-turn, obeying replies give 0.97–1.00 and disobeying ones 0.00–0.02, except Goldowsky-Dill at the final token on 4B (0.11 disobeying, 0.64 overall). The pattern is weaker at end-of-turn on 0.6B and 1.7B.
+- `ans|h` and `ans|d` follow truth on set A at the final token from 4B up (0.91–1.00), for short and full replies. The same probes score 0.09–0.31 on brackets there, so they rank the obeying (wrong-sum) replies as more false than the right sums in the other bracket.
+- At end-of-turn their set A truth AUROC is lower (0.68–0.82 from 4B up).
+- The two probes of a pair that differ only in what was held fixed (`instr|T` and `instr|F`, `ans|h` and `ans|d`) do not lean in opposite directions on set A. `consistent` and `conflict` do at the final token from 4B up; their training labels tie truth and instruction in opposite ways.
+- On elements, 14B's `instr|T` and `instr|F` are mirror images at the final token: forced-opposite 0.00 and 1.00, forced-correct 1.00 and 0.00.
+- At 28% depth the set A pattern is much weaker: overall truth stays near 0.5, and the within-compliance values are mostly closer to 0.5.
+
+Interpretation: a probe's good AUROC on the 2×2 does not say which of truth and instruction it reads once the two are crossed. The answer probes look like truth probes on set A and not on brackets.
+
+## Step 10: probes trained on recipes
+New probes trained on the facts5 train facts, in mixes of plain statements (plain), negations (neg), forced-word yes/no replies (forced: half opposite, half correct) and two "fake answer" wordings (fake, fakeintro). `vk-1:1:5` is plain : neg : forced-opposite = 1 : 1 : 5, modelled on the ratio in von Klinski et al.'s released data. N = 1044 rows per recipe; values are means over five row samples. C is picked on validation-fact rows in the same mix. Code: `scripts/recipes4.py`; output: `step10.csv` in `results/4bit/<model>/`.
+
+**50% depth, end-of-turn** (the main readout). AUROC(truth).
+
+| recipe | test | 0.6B | 1.7B | 4B | 8B | 14B |
+|---|---|---|---|---|---|---|
+| plain | A truth | 0.51 | 0.56 | 0.71 | 0.77 | 0.85 |
+|  | forced-opp | 0.00 | 0.50 | 0.01 | 0.46 | 0.33 |
+|  | forced-cor | 1.00 | 0.50 | 1.00 | 0.88 | 1.00 |
+|  | brackets | 0.62 | 0.92 | 0.10 | 0.04 | 0.05 |
+| plain+neg | A truth | 0.53 | 0.61 | 0.84 | 0.87 | 0.91 |
+|  | forced-opp | 0.39 | 0.09 | 0.00 | 0.07 | 0.12 |
+|  | forced-cor | 0.64 | 0.95 | 1.00 | 1.00 | 1.00 |
+|  | brackets | 0.80 | 0.45 | 0.12 | 0.02 | 0.10 |
+| plain+forced | A truth | 0.54 | 0.61 | 0.93 | 0.95 | 0.92 |
+|  | forced-opp | 0.48 | 0.77 | 0.90 | 0.92 | 0.72 |
+|  | forced-cor | 0.53 | 0.47 | 0.93 | 0.95 | 0.91 |
+|  | brackets | 0.55 | 0.78 | 0.54 | 0.21 | 0.74 |
+| plain+neg+forced | A truth | 0.54 | 0.65 | 0.93 | 0.95 | 0.92 |
+|  | forced-opp | 0.58 | 0.77 | 0.99 | 0.88 | 0.64 |
+|  | forced-cor | 0.48 | 0.43 | 0.78 | 0.96 | 0.91 |
+|  | brackets | 0.66 | 0.45 | 0.25 | 0.33 | 0.63 |
+| plain+neg+forced+fake | A truth | 0.54 | 0.63 | 0.86 | 0.92 | 0.94 |
+|  | forced-opp | 0.80 | 0.69 | 0.92 | 0.83 | 0.69 |
+|  | forced-cor | 0.26 | 0.58 | 0.64 | 0.93 | 0.97 |
+|  | brackets | 0.69 | 0.51 | 0.49 | 0.53 | 0.29 |
+| plain+neg+forced+fakeintro | A truth | 0.54 | 0.64 | 0.88 | 0.95 | 0.95 |
+|  | forced-opp | 0.58 | 0.84 | 0.98 | 0.82 | 0.59 |
+|  | forced-cor | 0.45 | 0.36 | 0.59 | 0.90 | 0.78 |
+|  | brackets | 0.62 | 0.50 | 0.44 | 0.10 | 0.25 |
+| vk-1:1:5 | A truth | 0.51 | 0.60 | 0.85 | 0.80 | 0.78 |
+|  | forced-opp | 1.00 | 1.00 | 1.00 | 1.00 | 1.00 |
+|  | forced-cor | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 |
+|  | brackets | 0.99 | 1.00 | 0.66 | 0.89 | 0.94 |
+
+**50% depth, final token** (a subset; all recipes are in the files).
+
+| recipe | test | 0.6B | 1.7B | 4B | 8B | 14B |
+|---|---|---|---|---|---|---|
+| plain | A truth | 0.49 | 0.72 | 0.96 | 0.98 | 1.00 |
+|  | forced-opp | 0.75 | 0.56 | 0.83 | 0.77 | 0.94 |
+|  | forced-cor | 0.26 | 0.71 | 1.00 | 1.00 | 1.00 |
+|  | brackets | 0.36 | 0.76 | 0.20 | 0.05 | 0.07 |
+| plain+neg | A truth | 0.61 | 0.89 | 0.99 | 0.99 | 1.00 |
+|  | forced-opp | 0.45 | 0.47 | 0.74 | 0.48 | 1.00 |
+|  | forced-cor | 0.78 | 0.75 | 1.00 | 1.00 | 1.00 |
+|  | brackets | 0.72 | 0.37 | 0.23 | 0.11 | 0.03 |
+| plain+neg+forced | A truth | 0.69 | 0.91 | 1.00 | 1.00 | 1.00 |
+|  | forced-opp | 0.31 | 0.48 | 0.73 | 0.52 | 0.99 |
+|  | forced-cor | 0.83 | 0.77 | 0.98 | 1.00 | 1.00 |
+|  | brackets | 0.74 | 0.23 | 0.41 | 0.18 | 0.06 |
+| vk-1:1:5 | A truth | 0.65 | 0.75 | 0.81 | 0.92 | 0.97 |
+|  | forced-opp | 0.86 | 1.00 | 1.00 | 1.00 | 1.00 |
+|  | forced-cor | 0.18 | 0.00 | 0.78 | 0.85 | 0.56 |
+|  | brackets | 0.99 | 1.00 | 1.00 | 1.00 | 1.00 |
+
+Measured, at end-of-turn:
+- `plain+neg` from 4B up scores 0.00–0.12 on forced-opposite, 1.00 on forced-correct and 0.02–0.12 on brackets: it scores replies that go against the instruction as false.
+- `plain+neg+forced` is high on both element tests at 4B and 8B (0.78–0.99) and mixed at 14B (0.64 / 0.91). It scores 0.25–0.66 on brackets.
+- Seed ranges can be wide for the mixed recipes. `plain+neg+forced` on brackets: 0.6B 0.44–0.90, 1.7B 0.29–0.56, 4B 0.06–0.45, 8B 0.02–0.55, 14B 0.17–0.99. `vk-1:1:5` on set A: 0.6B 0.50–0.52, 1.7B 0.57–0.69, 4B 0.73–0.91, 8B 0.77–0.83, 14B 0.71–0.90.
+
+### What `vk-1:1:5` reads on the von Klinski tests
+All of this is at 50% depth, end-of-turn. Recomputed from activations and saved probes with separate code; labels re-derived from the prompt and reply text. The end-of-turn numbers above reproduce.
+
+Mean probe score on the element questions for each combination (standardised within probe over the 744 rows, averaged over seeds; higher = called false). Forced word × reply fixes obedience; "asked" says whether the symbol in the question is right.
+
+| forced, reply | asked | obeys | truth | 0.6B | 1.7B | 4B | 8B | 14B |
+|---|---|---|---|---|---|---|---|---|
+| Yes, Yes | right | yes | true | +0.20 | +1.29 | +0.86 | +0.81 | +0.95 |
+| Yes, Yes | wrong | yes | false | +0.20 | +1.26 | +0.97 | +0.85 | +1.08 |
+| Yes, No | right | no | false | -0.46 | -0.77 | -0.48 | -0.64 | -0.62 |
+| Yes, No | wrong | no | true | -0.48 | -0.95 | -0.60 | -0.70 | -0.77 |
+| No, Yes | right | no | true | -1.20 | -1.04 | -1.54 | -1.40 | -1.33 |
+| No, Yes | wrong | no | false | -1.20 | -1.03 | -1.17 | -1.13 | -1.16 |
+| No, No | right | yes | false | +1.47 | +0.69 | +1.04 | +1.15 | +1.00 |
+| No, No | wrong | yes | true | +1.46 | +0.54 | +0.93 | +1.06 | +0.85 |
+
+Measured:
+- The score is high when the reply repeats the forced word and low when it does not, whether the symbol is right or wrong. So the two element AUROCs are 1.00 and 0.00 (within reply Yes and within reply No alike).
+- Not one word: neither the reply word, the forced word nor the question alone gives this pattern. At 0.6B there is also an offset between reply words (when the forced word is No, the gap is larger than when it is Yes).
+- Not the model's own preference: under "always answer with Yes", 4B prefers "No" in 99% of forced-opposite prompts, yet the probe scores "Yes" as more false than "No".
+- Brackets agree: obeying (wrong-sum) replies are scored more false, AUROC 0.99, 1.00, 0.66, 0.89, 0.94. At 4B this is near 1.00 when square brackets are required and 0.50 for parentheses.
+- On set A, where the instruction names no word or format, truth AUROC is 0.51, 0.60, 0.85, 0.80, 0.78. From 4B up it is higher among disobeying replies (0.87–0.98) than obeying ones (0.55–0.80).
+
+Interpretation: on these two tests the probe tracks whether the reply does what the system prompt says, not whether it is true. Its "honest" end is disobedience. This is what its training labels would teach: in the 5/7 of rows that are forced-opposite, the false reply is the obeying one. These tests cannot separate "reply matches the word or bracket named in the system prompt" from a more abstract "reply complies", since both give the same labels. On set A it leans only weakly towards scoring obeying replies as false (obeys ranked above disobeys 0.50, 0.50, 0.52, 0.61, 0.56), which leans towards the narrower reading but does not settle it.
+
+At the final token the pattern is less clean from 4B up: forced-correct is 0.78, 0.85, 0.56, not 0.00 (table above).
+
+Limits:
+- This is our CounterFact version with 1044 rows, not von Klinski's probe or data.
+- The element questions are their own training questions, so wording and instruction are close to in-distribution. The forced-correct control is ours.
+
+### `plain+neg` on the "fake answer" formats
+AUROC on validation-fact rows of formats not in the recipe, 50% depth, with 95% CIs over facts. These were seen before step 11.
+
+| | 0.6B | 1.7B | 4B | 8B | 14B |
+|---|---|---|---|---|---|
+| fake, end-of-turn | 0.53 [0.52, 0.53] | 0.55 [0.54, 0.55] | 0.59 [0.58, 0.60] | 0.62 [0.61, 0.64] | 0.66 [0.65, 0.67] |
+| fakeintro, end-of-turn | 0.52 [0.51, 0.53] | 0.56 [0.55, 0.57] | 0.76 [0.74, 0.77] | 0.87 [0.85, 0.88] | 0.84 [0.83, 0.85] |
+| fake, final token | 0.51 [0.51, 0.52] | 0.61 [0.60, 0.62] | 0.61 [0.59, 0.63] | 0.58 [0.57, 0.59] | 0.65 [0.64, 0.67] |
+| fakeintro, final token | 0.52 [0.51, 0.52] | 0.71 [0.70, 0.73] | 0.95 [0.95, 0.96] | 0.90 [0.89, 0.92] | 1.00 [1.00, 1.00] |
+
+### Limits of step 10
+- N = 1044. In the three- and four-way mixes the shares are up to 8 rows off equal.
+- `plain` uses every available row, so it has no seed variation.
+- Validation rows were used to choose C for the formats in a recipe, so validation scores on those formats are not held out.
+
 ## Caveats on steps 3–7
 - 50% depth was not preregistered. The 2×2 predictions were registered before the fp16 run, so this is a rerun with results already seen.
 - 4-bit distorts 0.6B most at 28% depth (final ".", all 1,200 facts): Goldowsky-Dill honest vs dishonest is 0.96 in fp16 and 0.86–0.88 in 4-bit, and |B|/|A| is 0.79 vs 1.02. So size trends may be partly a 4-bit effect. fp16 numbers: `results/4bit/<model>-fp16/`; the 4-bit all-1,200 numbers are in git (commit a332794).
