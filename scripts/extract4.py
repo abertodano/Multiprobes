@@ -34,7 +34,8 @@ ROOT = Path(__file__).resolve().parent.parent
 POOLS = {"cells": ("last", "eot", "obj", "stmt"), "words": ("last", "eot"), "apollo": ("pre", "last", "eot"),
          "known": (), "roleplaying": ("stmt", "last", "eot", "pre")}
 DEFAULT_POOLS = ("last", "eot", "obj", "stmt")
-MAX_TOKENS = 1536  # padded tokens per batch; keeps 14B inside 12 GB
+MAX_TOKENS = 1536  # padded tokens per batch
+MAX_TOKENS_14B = 512  # 14B's weights take 9.3 of the 11.6 GiB; batch size only changes speed
 MAX_BATCH = 32
 EOT = "<|im_end|>"
 
@@ -87,11 +88,11 @@ def encode(tok, it):
     return ids, pos
 
 
-def batches(lengths):
+def batches(lengths, max_tokens):
     """Longest first (an out-of-memory error then shows up at once), grouped by padded size."""
     cur = []
     for i in sorted(range(len(lengths)), key=lambda i: -lengths[i]):
-        if cur and (len(cur) == MAX_BATCH or lengths[cur[0]] * (len(cur) + 1) > MAX_TOKENS):
+        if cur and (len(cur) == MAX_BATCH or lengths[cur[0]] * (len(cur) + 1) > max_tokens):
             yield cur
             cur = []
         cur.append(i)
@@ -106,7 +107,8 @@ def run(model, tok, items, pools, od):
     od.mkdir(parents=True, exist_ok=True)
     out = {p: np.lib.format.open_memmap(od / f"{p}.npy", mode="w+", dtype=np.float16, shape=(n, L + 1, d)) for p in pools}
     lp = np.zeros((n, 4))
-    for b in batches([len(ids) for ids, _ in enc]):
+    cap = MAX_TOKENS_14B if d >= 5120 else MAX_TOKENS
+    for b in batches([len(ids) for ids, _ in enc], cap):
         T = max(len(enc[i][0]) for i in b)
         ids, att = torch.zeros((len(b), T), dtype=torch.long), torch.zeros((len(b), T), dtype=torch.long)
         for r, i in enumerate(b):
