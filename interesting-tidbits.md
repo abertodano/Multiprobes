@@ -46,6 +46,8 @@ Rows in the released files, with unique dialogues in brackets where they differ.
 - Turning `equal_dataset_weights` on would not give thirds: it balances the two source files (affirmative + negated together vs forced), giving 25 : 25 : 50.
 - Without the duplicate copies, and everything else unchanged, forced rows would be about 55% of the fit.
 
+It is therefore not immediately obvious from the published material how to assemble the training set the authors actually used: the paper's equal weighting, the released files (1 : 1 : 4) and what the released settings pass to the fit (about 1 : 1 : 5) all differ.
+
 **How to read the mismatch** (inference; the release does not settle it):
 
 - "Equally weighted" could mean that every statement appears in all three formats, or that no per-example weights are used. Both are true of the release, but neither gives the formats equal shares.
