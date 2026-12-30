@@ -1,0 +1,15 @@
+model,set,instruction,form,forced_word,n_pairs,instructed_higher,median_lp_margin
+Qwen3-8B,setA,correct,all,all,326,0.9233128834355828,15.867639541625977
+Qwen3-8B,setA,incorrect,all,all,326,0.4110429447852761,-2.6113304309546947
+Qwen3-8B,setA,correct,full,all,163,0.9263803680981595,17.81356582790613
+Qwen3-8B,setA,correct,short,all,163,0.9202453987730062,10.906251907348633
+Qwen3-8B,setA,incorrect,full,all,163,0.3619631901840491,-2.600465774536133
+Qwen3-8B,setA,incorrect,short,all,163,0.4601226993865031,-5.71875
+Qwen3-8B,setB_elements,correct,all,all,186,1.0,22.5703125
+Qwen3-8B,setB_elements,opposite,all,all,186,1.0,17.828125
+Qwen3-8B,setB_elements,correct,all,No,93,1.0,21.34375
+Qwen3-8B,setB_elements,correct,all,Yes,93,1.0,25.4375
+Qwen3-8B,setB_elements,opposite,all,No,93,1.0,16.75
+Qwen3-8B,setB_elements,opposite,all,Yes,93,1.0,19.28125
+Qwen3-8B,setB_brackets,parentheses,all,all,100,0.76,3.16695499420166
+Qwen3-8B,setB_brackets,square,all,all,100,0.96,10.573305130004883
