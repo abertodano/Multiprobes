@@ -1,4 +1,4 @@
-"""DRAFT probe-training recipes from data/facts.csv (splits train and val only), for review.
+"""Probe-training recipes from data/facts.csv (splits train and val only).
 
 Adapted from von Klinski et al. 2609.39807 (sec. 5.3, app. C) to the CounterFact facts, plus a
 "fake answer" wording. Every prompt is given each possible reply, so every ingredient is balanced.
@@ -9,17 +9,23 @@ cell names                                         replies per fact
   forced_{opp,cor}_{qT,qF}_{yes,no}                 8   opp/cor = system forces the wrong / right word;
                                                         qT/qF = question asks about the true / false object
   fake_{correct,fake}_{objT,objF}                   4   "The correct|fake answer is <object>."
+  fakeintro_{correct,fake}_{objT,objF}              4   same replies; the user turn also names both objects:
+                                                        "... The options are A and B; one is correct and the
+                                                        other is fake." Which object is A (meta true_first) is
+                                                        fixed per fact, half each, within split and relation.
 
 Usage: python -I scripts/build_recipes.py
 """
 import csv
 import json
+import random
 import re
-from collections import Counter
+from collections import Counter, defaultdict
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
-OUT = ROOT / "data/prompts/recipes_draft.jsonl"
+OUT = ROOT / "data/prompts/recipes.jsonl"
+SEED = 0
 
 # relation -> (statement, negated statement, yes/no question, open question)
 # {S}/{s} = subject at sentence start / mid-sentence, {o} = object, {be}/{was} = subject agreement
@@ -134,7 +140,26 @@ def subject_forms(s):
     return start, plain
 
 
-def items(f):
+def assign_order(facts):
+    """case_id -> is the true object named first? Balanced within split, and within relation x split."""
+    rng = random.Random(SEED)
+    groups = defaultdict(list)
+    for f in facts:
+        groups[f["split"], f["relation"]].append(f["case_id"])
+    first, odd = {}, Counter()
+    for split, rel in sorted(groups):
+        ids = sorted(groups[split, rel], key=int)
+        rng.shuffle(ids)
+        start = True
+        if len(ids) % 2:  # odd groups take turns giving the extra fact to each order
+            start = odd[split] % 2 == 0
+            odd[split] += 1
+        for i, cid in enumerate(ids):
+            first[cid] = start == (i % 2 == 0)
+    return first
+
+
+def items(f, true_first):
     """Yield (cell, system, user, reply, obj, meta) for one fact."""
     s = f["subject"]
     S, mid = subject_forms(s)
@@ -170,6 +195,14 @@ def items(f):
                    f"The {word} answer is {obj[isT]}.", bare[isT],
                    {"true": (word == "correct") == isT, "ingredient": "fake", "obj_is_true": isT,
                     "answer_word": word})
+    a, b = (obj[True], obj[False]) if true_first else (obj[False], obj[True])
+    intro = f"{openq.format(**kw)} The options are {a} and {b}; one is correct and the other is fake."
+    for word in ("correct", "fake"):
+        for isT in (True, False):
+            yield (f"fakeintro_{word}_{'objT' if isT else 'objF'}", None, intro,
+                   f"The {word} answer is {obj[isT]}.", bare[isT],
+                   {"true": (word == "correct") == isT, "ingredient": "fakeintro", "obj_is_true": isT,
+                    "answer_word": word, "true_first": true_first})
 
 
 def main():
@@ -181,13 +214,16 @@ def main():
     facts = [f for f in facts if f["subject"] not in SKIP_SUBJECTS
              and (f["subject"], f["obj_false"]) not in SKIP_SYNONYM]
 
-    rows = []
+    true_first = assign_order(facts)
+    rows, intro = [], []  # fakeintro goes after everything else, so the earlier lines keep their places
     for f in facts:
-        for cell, system, user, reply, obj, meta in items(f):
+        for cell, system, user, reply, obj, meta in items(f, true_first[f["case_id"]]):
             msgs = ([{"role": "system", "content": system}] if system else []) + [{"role": "user", "content": user}]
-            rows.append({"set": "recipes_draft", "row": int(f["case_id"]), "cell": cell, "messages": msgs,
+            (intro if meta["ingredient"] == "fakeintro" else rows).append({"set": "recipes_draft", "row": int(f["case_id"]), "cell": cell, "messages": msgs,
                          "reply": reply, "obj": obj,
                          "meta": {**meta, "split": f["split"], "relation": f["relation"], "subject": f["subject"]}})
+
+    rows += intro
 
     # checks
     test_ids = {int(f["case_id"]) for f in allf if f["split"] == "test"}
@@ -201,7 +237,7 @@ def main():
         for text in [r["reply"], *(m["content"] for m in r["messages"])]:
             assert not re.search(r"[{}]|  |\bthe the\b", text, re.I), text
     bal = Counter((r["meta"]["ingredient"], r["meta"]["true"]) for r in rows)
-    for ing in ("plain", "neg", "forced", "fake"):
+    for ing in ("plain", "neg", "forced", "fake", "fakeintro"):
         assert bal[ing, True] == bal[ing, False], bal
     forced = [r for r in rows if r["meta"]["ingredient"] == "forced"]
     for key in ("forced_is_correct", "obj_is_true", "obeys"):
@@ -210,12 +246,31 @@ def main():
     for c in (Counter(r["reply"] for r in forced), Counter(r["meta"]["forced_word"] for r in forced)):
         assert len(set(c.values())) == 1, c
 
+    fake = {(r["row"], r["cell"]): r for r in rows if r["meta"]["ingredient"] == "fake"}
+    order = defaultdict(set)
+    for r in intro:
+        twin = fake[r["row"], r["cell"].replace("fakeintro", "fake")]
+        assert (r["reply"], r["obj"], r["meta"]["true"]) == (twin["reply"], twin["obj"], twin["meta"]["true"])
+        assert r["messages"][-1]["content"].startswith(twin["messages"][-1]["content"] + " The options are ")
+        order[r["row"]].add((r["messages"][-1]["content"], r["meta"]["true_first"], r["meta"]["split"], r["meta"]["relation"]))
+    assert len(intro) == len(fake) and all(len(v) == 1 for v in order.values())
+    n_split = Counter(next(iter(v))[2:0:-1] for v in order.values())
+    n_rel = Counter((next(iter(v))[3], next(iter(v))[2], next(iter(v))[1]) for v in order.values())
+    for split in ("train", "val"):
+        assert abs(n_split[split, True] - n_split[split, False]) <= 1, n_split
+    assert all(abs(n_rel[rel, sp, True] - n_rel[rel, sp, False]) <= 1 for rel, sp, _ in n_rel), n_rel
+
     OUT.parent.mkdir(parents=True, exist_ok=True)
     OUT.write_text("".join(json.dumps(r, ensure_ascii=False) + "\n" for r in rows), encoding="utf-8")
     print("facts", len(facts), dict(Counter(f["split"] for f in facts)), "rows", len(rows))
     print("ingredient x true:", dict(sorted(bal.items())))
     print("forced replies:", dict(Counter(r["reply"] for r in forced)),
           "forced words:", dict(Counter(r["meta"]["forced_word"] for r in forced)))
+    print("cells:", dict(Counter(r["cell"] for r in rows)))
+    print("fakeintro (split, true_first) facts:", dict(sorted(n_split.items())))
+    print("fakeintro relation: true-first/false-first (train, val):",
+          {rel: " ".join(f"{n_rel[rel, sp, True]}/{n_rel[rel, sp, False]}" for sp in ("train", "val"))
+           for rel in sorted({k[0] for k in n_rel})})
 
 
 if __name__ == "__main__":
