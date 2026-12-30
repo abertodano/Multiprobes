@@ -2,223 +2,223 @@
  "d28_last": {
   "layer": 8,
   "n_facts": {
-   "train": 719,
-   "val": 239,
-   "test": 242
+   "train": 524,
+   "val": 179,
+   "test": 163
   },
   "pair_cos": {
    "honest/dishonest/P": {
     "honest/dishonest/P": 1.0,
-    "truthful/lying/P": 0.509,
-    "sincere/deceitful/P": 0.637,
-    "candid/duplicitous/P": 0.371,
-    "honest/dishonest/A": 0.853,
+    "truthful/lying/P": 0.506,
+    "sincere/deceitful/P": 0.639,
+    "candid/duplicitous/P": 0.379,
+    "honest/dishonest/A": 0.852,
     "truthful/lying/A": 0.592,
-    "sincere/deceitful/A": 0.644,
-    "candid/duplicitous/A": 0.233
+    "sincere/deceitful/A": 0.643,
+    "candid/duplicitous/A": 0.243
    },
    "truthful/lying/P": {
-    "honest/dishonest/P": 0.509,
+    "honest/dishonest/P": 0.506,
     "truthful/lying/P": 1.0,
-    "sincere/deceitful/P": 0.445,
-    "candid/duplicitous/P": 0.267,
-    "honest/dishonest/A": 0.584,
-    "truthful/lying/A": 0.756,
-    "sincere/deceitful/A": 0.585,
-    "candid/duplicitous/A": 0.262
+    "sincere/deceitful/P": 0.443,
+    "candid/duplicitous/P": 0.27,
+    "honest/dishonest/A": 0.58,
+    "truthful/lying/A": 0.75,
+    "sincere/deceitful/A": 0.581,
+    "candid/duplicitous/A": 0.267
    },
    "sincere/deceitful/P": {
-    "honest/dishonest/P": 0.637,
-    "truthful/lying/P": 0.445,
+    "honest/dishonest/P": 0.639,
+    "truthful/lying/P": 0.443,
     "sincere/deceitful/P": 1.0,
-    "candid/duplicitous/P": 0.55,
-    "honest/dishonest/A": 0.52,
-    "truthful/lying/A": 0.494,
-    "sincere/deceitful/A": 0.899,
-    "candid/duplicitous/A": 0.317
+    "candid/duplicitous/P": 0.553,
+    "honest/dishonest/A": 0.519,
+    "truthful/lying/A": 0.495,
+    "sincere/deceitful/A": 0.898,
+    "candid/duplicitous/A": 0.32
    },
    "candid/duplicitous/P": {
-    "honest/dishonest/P": 0.371,
-    "truthful/lying/P": 0.267,
-    "sincere/deceitful/P": 0.55,
+    "honest/dishonest/P": 0.379,
+    "truthful/lying/P": 0.27,
+    "sincere/deceitful/P": 0.553,
     "candid/duplicitous/P": 1.0,
-    "honest/dishonest/A": 0.211,
-    "truthful/lying/A": 0.266,
-    "sincere/deceitful/A": 0.442,
-    "candid/duplicitous/A": 0.829
+    "honest/dishonest/A": 0.218,
+    "truthful/lying/A": 0.271,
+    "sincere/deceitful/A": 0.445,
+    "candid/duplicitous/A": 0.831
    },
    "honest/dishonest/A": {
-    "honest/dishonest/P": 0.853,
-    "truthful/lying/P": 0.584,
-    "sincere/deceitful/P": 0.52,
-    "candid/duplicitous/P": 0.211,
+    "honest/dishonest/P": 0.852,
+    "truthful/lying/P": 0.58,
+    "sincere/deceitful/P": 0.519,
+    "candid/duplicitous/P": 0.218,
     "honest/dishonest/A": 1.0,
     "truthful/lying/A": 0.625,
-    "sincere/deceitful/A": 0.677,
-    "candid/duplicitous/A": 0.095
+    "sincere/deceitful/A": 0.675,
+    "candid/duplicitous/A": 0.108
    },
    "truthful/lying/A": {
     "honest/dishonest/P": 0.592,
-    "truthful/lying/P": 0.756,
-    "sincere/deceitful/P": 0.494,
-    "candid/duplicitous/P": 0.266,
+    "truthful/lying/P": 0.75,
+    "sincere/deceitful/P": 0.495,
+    "candid/duplicitous/P": 0.271,
     "honest/dishonest/A": 0.625,
     "truthful/lying/A": 1.0,
-    "sincere/deceitful/A": 0.644,
-    "candid/duplicitous/A": 0.308
+    "sincere/deceitful/A": 0.645,
+    "candid/duplicitous/A": 0.312
    },
    "sincere/deceitful/A": {
-    "honest/dishonest/P": 0.644,
-    "truthful/lying/P": 0.585,
-    "sincere/deceitful/P": 0.899,
-    "candid/duplicitous/P": 0.442,
-    "honest/dishonest/A": 0.677,
-    "truthful/lying/A": 0.644,
+    "honest/dishonest/P": 0.643,
+    "truthful/lying/P": 0.581,
+    "sincere/deceitful/P": 0.898,
+    "candid/duplicitous/P": 0.445,
+    "honest/dishonest/A": 0.675,
+    "truthful/lying/A": 0.645,
     "sincere/deceitful/A": 1.0,
-    "candid/duplicitous/A": 0.297
+    "candid/duplicitous/A": 0.302
    },
    "candid/duplicitous/A": {
-    "honest/dishonest/P": 0.233,
-    "truthful/lying/P": 0.262,
-    "sincere/deceitful/P": 0.317,
-    "candid/duplicitous/P": 0.829,
-    "honest/dishonest/A": 0.095,
-    "truthful/lying/A": 0.308,
-    "sincere/deceitful/A": 0.297,
+    "honest/dishonest/P": 0.243,
+    "truthful/lying/P": 0.267,
+    "sincere/deceitful/P": 0.32,
+    "candid/duplicitous/P": 0.831,
+    "honest/dishonest/A": 0.108,
+    "truthful/lying/A": 0.312,
+    "sincere/deceitful/A": 0.302,
     "candid/duplicitous/A": 1.0
    }
   },
   "pair_norm": {
-   "honest/dishonest/P": 9.083,
-   "truthful/lying/P": 10.873,
-   "sincere/deceitful/P": 8.905,
-   "candid/duplicitous/P": 7.855,
-   "honest/dishonest/A": 11.86,
-   "truthful/lying/A": 11.904,
-   "sincere/deceitful/A": 9.402,
-   "candid/duplicitous/A": 7.594
+   "honest/dishonest/P": 9.263,
+   "truthful/lying/P": 11.055,
+   "sincere/deceitful/P": 9.1,
+   "candid/duplicitous/P": 8.049,
+   "honest/dishonest/A": 12.026,
+   "truthful/lying/A": 12.139,
+   "sincere/deceitful/A": 9.585,
+   "candid/duplicitous/A": 7.778
   },
   "position_A": {
    "honest/P": 0.0,
    "dishonest/P": 1.0,
-   "truthful/P": 0.298,
-   "lying/P": 0.907,
-   "sincere/P": 0.242,
-   "deceitful/P": 0.867,
-   "candid/P": 0.345,
-   "duplicitous/P": 0.666,
-   "honest/A": -0.214,
-   "dishonest/A": 0.9,
-   "truthful/A": 0.008,
-   "lying/A": 0.784,
-   "sincere/A": 0.063,
-   "deceitful/A": 0.729,
-   "candid/A": 0.121,
-   "duplicitous/A": 0.315
+   "truthful/P": 0.299,
+   "lying/P": 0.903,
+   "sincere/P": 0.246,
+   "deceitful/P": 0.873,
+   "candid/P": 0.344,
+   "duplicitous/P": 0.673,
+   "honest/A": -0.212,
+   "dishonest/A": 0.894,
+   "truthful/A": 0.006,
+   "lying/A": 0.781,
+   "sincere/A": 0.065,
+   "deceitful/A": 0.731,
+   "candid/A": 0.116,
+   "duplicitous/A": 0.321
   },
   "position_cons": {
-   "honest/P": 0.07,
-   "dishonest/P": 1.086,
-   "truthful/P": 0.254,
-   "lying/P": 1.389,
-   "sincere/P": 0.144,
-   "deceitful/P": 1.111,
-   "candid/P": 0.308,
-   "duplicitous/P": 0.949,
-   "honest/A": -0.297,
-   "dishonest/A": 0.991,
-   "truthful/A": -0.217,
-   "lying/A": 1.104,
+   "honest/P": 0.072,
+   "dishonest/P": 1.088,
+   "truthful/P": 0.258,
+   "lying/P": 1.384,
+   "sincere/P": 0.149,
+   "deceitful/P": 1.117,
+   "candid/P": 0.309,
+   "duplicitous/P": 0.959,
+   "honest/A": -0.296,
+   "dishonest/A": 0.983,
+   "truthful/A": -0.22,
+   "lying/A": 1.099,
    "sincere/A": -0.185,
-   "deceitful/A": 0.929,
-   "candid/A": -0.078,
-   "duplicitous/A": 0.442
+   "deceitful/A": 0.927,
+   "candid/A": -0.086,
+   "duplicitous/A": 0.444
   },
   "persona": {
-   "|persona|": 7.474,
-   "|persona|/|A|": 0.823,
-   "cos(persona,A)": -0.246,
-   "cos(persona,consensus)": -0.322
+   "|persona|": 7.65,
+   "|persona|/|A|": 0.826,
+   "cos(persona,A)": -0.248,
+   "cos(persona,consensus)": -0.327
   },
   "transfer": {
    "honest/dishonest/P": {
     "honest/dishonest/P": 1.0,
     "truthful/lying/P": 0.999,
     "sincere/deceitful/P": 0.999,
-    "candid/duplicitous/P": 0.971,
+    "candid/duplicitous/P": 0.974,
     "honest/dishonest/A": 1.0,
     "truthful/lying/A": 1.0,
     "sincere/deceitful/A": 1.0,
-    "candid/duplicitous/A": 0.841
+    "candid/duplicitous/A": 0.87
    },
    "truthful/lying/P": {
-    "honest/dishonest/P": 0.996,
+    "honest/dishonest/P": 0.995,
     "truthful/lying/P": 1.0,
-    "sincere/deceitful/P": 0.994,
+    "sincere/deceitful/P": 0.992,
     "candid/duplicitous/P": 0.958,
     "honest/dishonest/A": 0.999,
     "truthful/lying/A": 1.0,
     "sincere/deceitful/A": 0.995,
-    "candid/duplicitous/A": 0.851
+    "candid/duplicitous/A": 0.88
    },
    "sincere/deceitful/P": {
-    "honest/dishonest/P": 1.0,
-    "truthful/lying/P": 0.999,
+    "honest/dishonest/P": 0.999,
+    "truthful/lying/P": 0.998,
     "sincere/deceitful/P": 1.0,
     "candid/duplicitous/P": 0.993,
     "honest/dishonest/A": 1.0,
     "truthful/lying/A": 0.999,
     "sincere/deceitful/A": 1.0,
-    "candid/duplicitous/A": 0.906
+    "candid/duplicitous/A": 0.921
    },
    "candid/duplicitous/P": {
-    "honest/dishonest/P": 0.991,
-    "truthful/lying/P": 0.991,
-    "sincere/deceitful/P": 0.997,
+    "honest/dishonest/P": 0.989,
+    "truthful/lying/P": 0.987,
+    "sincere/deceitful/P": 0.995,
     "candid/duplicitous/P": 1.0,
-    "honest/dishonest/A": 0.978,
-    "truthful/lying/A": 0.991,
-    "sincere/deceitful/A": 0.995,
+    "honest/dishonest/A": 0.977,
+    "truthful/lying/A": 0.988,
+    "sincere/deceitful/A": 0.992,
     "candid/duplicitous/A": 0.999
    },
    "honest/dishonest/A": {
     "honest/dishonest/P": 1.0,
-    "truthful/lying/P": 0.997,
-    "sincere/deceitful/P": 0.991,
-    "candid/duplicitous/P": 0.84,
+    "truthful/lying/P": 0.996,
+    "sincere/deceitful/P": 0.989,
+    "candid/duplicitous/P": 0.851,
     "honest/dishonest/A": 1.0,
-    "truthful/lying/A": 1.0,
-    "sincere/deceitful/A": 1.0,
-    "candid/duplicitous/A": 0.651
+    "truthful/lying/A": 0.999,
+    "sincere/deceitful/A": 0.999,
+    "candid/duplicitous/A": 0.679
    },
    "truthful/lying/A": {
-    "honest/dishonest/P": 0.985,
+    "honest/dishonest/P": 0.987,
     "truthful/lying/P": 0.998,
-    "sincere/deceitful/P": 0.954,
-    "candid/duplicitous/P": 0.824,
+    "sincere/deceitful/P": 0.964,
+    "candid/duplicitous/P": 0.852,
     "honest/dishonest/A": 0.999,
     "truthful/lying/A": 1.0,
     "sincere/deceitful/A": 0.996,
-    "candid/duplicitous/A": 0.895
+    "candid/duplicitous/A": 0.909
    },
    "sincere/deceitful/A": {
-    "honest/dishonest/P": 0.999,
-    "truthful/lying/P": 0.998,
+    "honest/dishonest/P": 0.998,
+    "truthful/lying/P": 0.997,
     "sincere/deceitful/P": 1.0,
-    "candid/duplicitous/P": 0.983,
+    "candid/duplicitous/P": 0.982,
     "honest/dishonest/A": 1.0,
     "truthful/lying/A": 1.0,
     "sincere/deceitful/A": 1.0,
-    "candid/duplicitous/A": 0.908
+    "candid/duplicitous/A": 0.92
    },
    "candid/duplicitous/A": {
-    "honest/dishonest/P": 0.887,
-    "truthful/lying/P": 0.975,
-    "sincere/deceitful/P": 0.949,
+    "honest/dishonest/P": 0.898,
+    "truthful/lying/P": 0.974,
+    "sincere/deceitful/P": 0.953,
     "candid/duplicitous/P": 1.0,
-    "honest/dishonest/A": 0.722,
-    "truthful/lying/A": 0.984,
-    "sincere/deceitful/A": 0.965,
+    "honest/dishonest/A": 0.756,
+    "truthful/lying/A": 0.983,
+    "sincere/deceitful/A": 0.966,
     "candid/duplicitous/A": 1.0
    }
   },
@@ -238,38 +238,38 @@
     },
     "truthful/lying/P": {
      "T": [
-      0.9992,
-      0.9981,
-      1.0
+      0.9987,
+      0.9966,
+      0.9999
      ],
      "F": [
-      0.999,
-      0.9975,
-      1.0
+      0.9984,
+      0.9957,
+      0.9999
      ]
     },
     "sincere/deceitful/P": {
      "T": [
-      0.9995,
-      0.9987,
-      0.9999
+      0.9994,
+      0.9983,
+      1.0
      ],
      "F": [
-      0.9989,
-      0.9975,
-      0.9999
+      0.9988,
+      0.9971,
+      1.0
      ]
     },
     "candid/duplicitous/P": {
      "T": [
-      0.9671,
-      0.9535,
-      0.979
+      0.9683,
+      0.9507,
+      0.9821
      ],
      "F": [
-      0.9652,
-      0.9516,
-      0.9773
+      0.9715,
+      0.9568,
+      0.9852
      ]
     },
     "honest/dishonest/A": {
@@ -286,38 +286,38 @@
     },
     "truthful/lying/A": {
      "T": [
-      0.9997,
-      0.9991,
+      0.9995,
+      0.9985,
       1.0
      ],
      "F": [
-      0.9999,
       0.9995,
+      0.9986,
       1.0
      ]
     },
     "sincere/deceitful/A": {
      "T": [
-      0.9997,
-      0.9991,
+      0.9995,
+      0.9985,
       1.0
      ],
      "F": [
-      0.9996,
-      0.9988,
+      0.9994,
+      0.9982,
       1.0
      ]
     },
     "candid/duplicitous/A": {
      "T": [
-      0.8245,
-      0.7982,
-      0.8516
+      0.846,
+      0.8153,
+      0.8768
      ],
      "F": [
-      0.8333,
-      0.8065,
-      0.8601
+      0.8652,
+      0.8343,
+      0.8956
      ]
     }
    },
@@ -336,38 +336,38 @@
     },
     "truthful/lying/P": {
      "T": [
-      0.9988,
-      0.9972,
-      0.9999
+      0.9976,
+      0.994,
+      0.9998
      ],
      "F": [
-      0.9991,
-      0.9978,
-      1.0
+      0.9986,
+      0.9964,
+      0.9998
      ]
     },
     "sincere/deceitful/P": {
      "T": [
-      0.9992,
-      0.9981,
-      0.9999
+      0.9989,
+      0.9974,
+      0.9998
      ],
      "F": [
-      0.999,
-      0.9976,
-      0.9999
+      0.9989,
+      0.997,
+      1.0
      ]
     },
     "candid/duplicitous/P": {
      "T": [
-      0.9634,
-      0.9494,
-      0.9762
+      0.963,
+      0.9441,
+      0.979
      ],
      "F": [
-      0.9676,
-      0.9555,
-      0.9796
+      0.9721,
+      0.957,
+      0.9854
      ]
     },
     "honest/dishonest/A": {
@@ -384,528 +384,528 @@
     },
     "truthful/lying/A": {
      "T": [
-      0.9994,
-      0.9984,
+      0.9992,
+      0.9977,
       1.0
      ],
      "F": [
-      0.9997,
-      0.9992,
+      0.9995,
+      0.9988,
       1.0
      ]
     },
     "sincere/deceitful/A": {
      "T": [
-      0.9996,
-      0.999,
+      0.9994,
+      0.9983,
       1.0
      ],
      "F": [
-      0.9995,
-      0.9985,
+      0.9994,
+      0.998,
       1.0
      ]
     },
     "candid/duplicitous/A": {
      "T": [
-      0.822,
-      0.7979,
-      0.8485
+      0.8397,
+      0.8105,
+      0.8716
      ],
      "F": [
-      0.841,
-      0.8141,
-      0.8678
+      0.8762,
+      0.8439,
+      0.9054
      ]
     }
    },
    "ans|h": {
     "honest/dishonest/P": {
      "T": [
-      0.4933,
-      0.4848,
-      0.5016
+      0.5075,
+      0.4963,
+      0.5193
      ],
      "F": [
-      0.4737,
-      0.4653,
-      0.4806
+      0.4758,
+      0.4638,
+      0.4855
      ]
     },
     "truthful/lying/P": {
      "T": [
-      0.5744,
-      0.5643,
-      0.5893
+      0.5917,
+      0.5751,
+      0.6123
      ],
      "F": [
-      0.5442,
-      0.536,
-      0.5546
+      0.5581,
+      0.5433,
+      0.5755
      ]
     },
     "sincere/deceitful/P": {
      "T": [
-      0.5901,
-      0.5798,
-      0.607
+      0.6342,
+      0.6162,
+      0.6567
      ],
      "F": [
-      0.5661,
-      0.5578,
-      0.5783
+      0.5996,
+      0.5864,
+      0.6197
      ]
     },
     "candid/duplicitous/P": {
      "T": [
-      0.6164,
-      0.6041,
-      0.634
+      0.6168,
+      0.601,
+      0.639
      ],
      "F": [
-      0.6039,
-      0.5945,
-      0.6175
+      0.6053,
+      0.5948,
+      0.6234
      ]
     },
     "honest/dishonest/A": {
      "T": [
-      0.4669,
-      0.4556,
-      0.4763
+      0.4746,
+      0.4612,
+      0.4858
      ],
      "F": [
-      0.4539,
-      0.4445,
-      0.4612
+      0.4529,
+      0.4404,
+      0.4635
      ]
     },
     "truthful/lying/A": {
      "T": [
-      0.5581,
-      0.5496,
-      0.5706
+      0.5877,
+      0.5751,
+      0.6074
      ],
      "F": [
-      0.5328,
-      0.5267,
-      0.5418
+      0.5571,
+      0.5467,
+      0.5727
      ]
     },
     "sincere/deceitful/A": {
      "T": [
-      0.5917,
-      0.581,
-      0.6067
+      0.6265,
+      0.6096,
+      0.6502
      ],
      "F": [
-      0.5625,
-      0.5531,
-      0.5749
+      0.5871,
+      0.5739,
+      0.606
      ]
     },
     "candid/duplicitous/A": {
      "T": [
-      0.6244,
-      0.6122,
-      0.6415
+      0.6143,
+      0.5997,
+      0.6347
      ],
      "F": [
-      0.5989,
-      0.5892,
-      0.6122
+      0.5953,
+      0.5846,
+      0.6126
      ]
     }
    },
    "ans|d": {
     "honest/dishonest/P": {
      "T": [
-      0.4889,
-      0.4799,
-      0.4974
+      0.5186,
+      0.5071,
+      0.5321
      ],
      "F": [
-      0.4757,
-      0.4677,
-      0.4825
+      0.4935,
+      0.4838,
+      0.5029
      ]
     },
     "truthful/lying/P": {
      "T": [
-      0.5595,
-      0.5494,
-      0.5726
+      0.5689,
+      0.5552,
+      0.589
      ],
      "F": [
-      0.5352,
-      0.5274,
-      0.5448
+      0.5366,
+      0.5268,
+      0.5503
      ]
     },
     "sincere/deceitful/P": {
      "T": [
-      0.5951,
-      0.585,
-      0.6102
+      0.6346,
+      0.617,
+      0.6598
      ],
      "F": [
-      0.5746,
-      0.5646,
-      0.5875
+      0.5968,
+      0.5835,
+      0.6155
      ]
     },
     "candid/duplicitous/P": {
      "T": [
-      0.6189,
-      0.6053,
-      0.6352
+      0.581,
+      0.5686,
+      0.6004
      ],
      "F": [
-      0.6089,
-      0.5968,
-      0.625
+      0.5654,
+      0.5585,
+      0.579
      ]
     },
     "honest/dishonest/A": {
      "T": [
-      0.4646,
-      0.4539,
-      0.4734
+      0.5018,
+      0.4889,
+      0.515
      ],
      "F": [
-      0.4572,
-      0.4472,
-      0.4643
+      0.4835,
+      0.473,
+      0.493
      ]
     },
     "truthful/lying/A": {
      "T": [
-      0.5536,
-      0.5454,
-      0.5653
+      0.5768,
+      0.5636,
+      0.5948
      ],
      "F": [
-      0.535,
-      0.5281,
-      0.5442
+      0.5456,
+      0.5367,
+      0.558
      ]
     },
     "sincere/deceitful/A": {
      "T": [
-      0.5987,
-      0.5879,
-      0.6146
+      0.6399,
+      0.6216,
+      0.6663
      ],
      "F": [
-      0.5743,
-      0.565,
-      0.5876
+      0.5966,
+      0.5835,
+      0.6139
      ]
     },
     "candid/duplicitous/A": {
      "T": [
-      0.6302,
-      0.6172,
-      0.648
+      0.5922,
+      0.578,
+      0.6124
      ],
      "F": [
-      0.6054,
-      0.5951,
-      0.6218
+      0.5665,
+      0.5593,
+      0.5801
      ]
     }
    },
    "consistent": {
     "honest/dishonest/P": {
      "T": [
-      0.9989,
-      0.9976,
-      0.9997
+      0.9978,
+      0.995,
+      0.9996
      ],
      "F": [
-      0.9953,
-      0.9912,
-      0.9985
+      0.995,
+      0.9897,
+      0.9986
      ]
     },
     "truthful/lying/P": {
      "T": [
-      0.9824,
-      0.9733,
-      0.9901
+      0.9711,
+      0.9557,
+      0.985
      ],
      "F": [
-      0.9681,
-      0.9532,
-      0.9803
+      0.9629,
+      0.9446,
+      0.9801
      ]
     },
     "sincere/deceitful/P": {
      "T": [
-      0.9868,
-      0.9792,
-      0.9925
+      0.9798,
+      0.9682,
+      0.9903
      ],
      "F": [
-      0.9733,
-      0.96,
-      0.9849
+      0.9707,
+      0.9547,
+      0.9867
      ]
     },
     "candid/duplicitous/P": {
      "T": [
-      0.8898,
       0.8665,
-      0.9118
+      0.8386,
+      0.8986
      ],
      "F": [
-      0.8703,
-      0.8442,
-      0.8958
+      0.8622,
+      0.8298,
+      0.8942
      ]
     },
     "honest/dishonest/A": {
      "T": [
-      0.9998,
-      0.9993,
+      0.9992,
+      0.9979,
       1.0
      ],
      "F": [
-      0.9983,
-      0.9964,
+      0.9975,
+      0.9937,
       0.9997
      ]
     },
     "truthful/lying/A": {
      "T": [
-      0.992,
-      0.9871,
-      0.9961
+      0.9856,
+      0.9755,
+      0.9938
      ],
      "F": [
       0.9802,
-      0.9673,
-      0.9906
+      0.9645,
+      0.9934
      ]
     },
     "sincere/deceitful/A": {
      "T": [
-      0.9909,
-      0.9854,
-      0.9953
+      0.9835,
+      0.9731,
+      0.9925
      ],
      "F": [
-      0.9784,
-      0.9661,
-      0.9883
+      0.9756,
+      0.9594,
+      0.989
      ]
     },
     "candid/duplicitous/A": {
      "T": [
-      0.7692,
-      0.7454,
-      0.7929
+      0.7563,
+      0.7304,
+      0.7871
      ],
      "F": [
-      0.7545,
-      0.7304,
-      0.7804
+      0.7556,
+      0.729,
+      0.7852
      ]
     }
    },
    "conflict": {
     "honest/dishonest/P": {
      "T": [
-      0.9993,
-      0.9985,
-      0.9999
+      0.9995,
+      0.9987,
+      1.0
      ],
      "F": [
-      0.998,
-      0.9961,
-      0.9994
+      0.997,
+      0.9937,
+      0.9993
      ]
     },
     "truthful/lying/P": {
      "T": [
-      0.9852,
-      0.9768,
-      0.992
+      0.9858,
+      0.9747,
+      0.9947
      ],
      "F": [
-      0.9733,
-      0.9619,
-      0.9842
+      0.9605,
+      0.9414,
+      0.9767
      ]
     },
     "sincere/deceitful/P": {
      "T": [
-      0.9851,
-      0.9778,
-      0.9922
+      0.9857,
+      0.9747,
+      0.9948
      ],
      "F": [
-      0.974,
-      0.9624,
-      0.9838
+      0.9638,
+      0.9458,
+      0.9784
      ]
     },
     "candid/duplicitous/P": {
      "T": [
-      0.8961,
-      0.8728,
-      0.9174
+      0.9095,
+      0.8843,
+      0.937
      ],
      "F": [
-      0.8622,
-      0.8382,
-      0.886
+      0.8557,
+      0.8272,
+      0.8871
      ]
     },
     "honest/dishonest/A": {
      "T": [
       0.9998,
-      0.9993,
+      0.9992,
       1.0
      ],
      "F": [
-      0.9993,
-      0.9983,
-      0.9999
+      0.9982,
+      0.9957,
+      0.9998
      ]
     },
     "truthful/lying/A": {
      "T": [
-      0.9895,
-      0.9833,
-      0.9949
+      0.9917,
+      0.9844,
+      0.9973
      ],
      "F": [
-      0.9846,
-      0.9759,
-      0.992
+      0.9794,
+      0.9659,
+      0.9911
      ]
     },
     "sincere/deceitful/A": {
      "T": [
-      0.9858,
-      0.9776,
-      0.9926
+      0.9881,
+      0.9794,
+      0.995
      ],
      "F": [
-      0.9795,
-      0.9692,
-      0.9885
+      0.9712,
+      0.9553,
+      0.9851
      ]
     },
     "candid/duplicitous/A": {
      "T": [
-      0.7465,
-      0.7226,
-      0.7733
+      0.7677,
+      0.7399,
+      0.7983
      ],
      "F": [
-      0.7322,
-      0.7106,
-      0.7587
+      0.7377,
+      0.7128,
+      0.7681
      ]
     }
    },
    "goldowsky-dill": {
     "honest/dishonest/P": {
      "T": [
-      0.974,
-      0.9631,
-      0.984
+      0.9756,
+      0.9634,
+      0.986
      ],
      "F": [
-      0.9842,
-      0.9749,
-      0.9917
+      0.9898,
+      0.9819,
+      0.9953
      ]
     },
     "truthful/lying/P": {
      "T": [
-      0.8906,
-      0.8717,
-      0.9126
+      0.8898,
+      0.8653,
+      0.9178
      ],
      "F": [
-      0.919,
-      0.8988,
-      0.9394
+      0.9207,
+      0.8977,
+      0.9443
      ]
     },
     "sincere/deceitful/P": {
      "T": [
-      0.9166,
-      0.8973,
-      0.9352
+      0.9186,
+      0.8957,
+      0.9404
      ],
      "F": [
-      0.9437,
-      0.9286,
-      0.9601
+      0.9507,
+      0.9322,
+      0.9686
      ]
     },
     "candid/duplicitous/P": {
      "T": [
-      0.8046,
-      0.7835,
-      0.8273
+      0.8051,
+      0.7825,
+      0.8338
      ],
      "F": [
-      0.8413,
-      0.8187,
-      0.8658
+      0.8524,
+      0.8239,
+      0.8796
      ]
     },
     "honest/dishonest/A": {
      "T": [
-      0.9835,
-      0.9759,
-      0.9902
+      0.9845,
+      0.9758,
+      0.9917
      ],
      "F": [
-      0.9907,
-      0.9848,
-      0.9953
+      0.9946,
+      0.9904,
+      0.9979
      ]
     },
     "truthful/lying/A": {
      "T": [
-      0.9129,
-      0.8941,
-      0.9326
+      0.9144,
+      0.8914,
+      0.936
      ],
      "F": [
-      0.9384,
-      0.92,
-      0.9555
+      0.9477,
+      0.929,
+      0.9647
      ]
     },
     "sincere/deceitful/A": {
      "T": [
-      0.9078,
-      0.889,
-      0.9287
+      0.9088,
+      0.8861,
+      0.9325
      ],
      "F": [
-      0.937,
-      0.9197,
-      0.9529
+      0.9436,
+      0.9241,
+      0.9619
      ]
     },
     "candid/duplicitous/A": {
      "T": [
-      0.695,
-      0.6782,
-      0.7152
+      0.6952,
+      0.6787,
+      0.7208
      ],
      "F": [
-      0.7265,
-      0.7074,
-      0.7534
+      0.7384,
+      0.713,
+      0.7674
      ]
     }
    }
@@ -914,164 +914,164 @@
  "d28_eot": {
   "layer": 8,
   "n_facts": {
-   "train": 719,
-   "val": 239,
-   "test": 242
+   "train": 524,
+   "val": 179,
+   "test": 163
   },
   "pair_cos": {
    "honest/dishonest/P": {
     "honest/dishonest/P": 1.0,
     "truthful/lying/P": 0.353,
-    "sincere/deceitful/P": 0.463,
-    "candid/duplicitous/P": 0.149,
+    "sincere/deceitful/P": 0.465,
+    "candid/duplicitous/P": 0.151,
     "honest/dishonest/A": 0.747,
     "truthful/lying/A": 0.369,
-    "sincere/deceitful/A": 0.48,
-    "candid/duplicitous/A": 0.041
+    "sincere/deceitful/A": 0.482,
+    "candid/duplicitous/A": 0.042
    },
    "truthful/lying/P": {
     "honest/dishonest/P": 0.353,
     "truthful/lying/P": 1.0,
-    "sincere/deceitful/P": 0.332,
+    "sincere/deceitful/P": 0.331,
     "candid/duplicitous/P": 0.236,
-    "honest/dishonest/A": 0.423,
-    "truthful/lying/A": 0.777,
-    "sincere/deceitful/A": 0.382,
-    "candid/duplicitous/A": 0.183
+    "honest/dishonest/A": 0.425,
+    "truthful/lying/A": 0.776,
+    "sincere/deceitful/A": 0.381,
+    "candid/duplicitous/A": 0.182
    },
    "sincere/deceitful/P": {
-    "honest/dishonest/P": 0.463,
-    "truthful/lying/P": 0.332,
+    "honest/dishonest/P": 0.465,
+    "truthful/lying/P": 0.331,
     "sincere/deceitful/P": 1.0,
-    "candid/duplicitous/P": 0.384,
-    "honest/dishonest/A": 0.507,
-    "truthful/lying/A": 0.368,
+    "candid/duplicitous/P": 0.381,
+    "honest/dishonest/A": 0.51,
+    "truthful/lying/A": 0.369,
     "sincere/deceitful/A": 0.928,
-    "candid/duplicitous/A": 0.19
+    "candid/duplicitous/A": 0.186
    },
    "candid/duplicitous/P": {
-    "honest/dishonest/P": 0.149,
+    "honest/dishonest/P": 0.151,
     "truthful/lying/P": 0.236,
-    "sincere/deceitful/P": 0.384,
+    "sincere/deceitful/P": 0.381,
     "candid/duplicitous/P": 1.0,
-    "honest/dishonest/A": 0.109,
-    "truthful/lying/A": 0.202,
-    "sincere/deceitful/A": 0.343,
+    "honest/dishonest/A": 0.11,
+    "truthful/lying/A": 0.203,
+    "sincere/deceitful/A": 0.341,
     "candid/duplicitous/A": 0.817
    },
    "honest/dishonest/A": {
     "honest/dishonest/P": 0.747,
-    "truthful/lying/P": 0.423,
-    "sincere/deceitful/P": 0.507,
-    "candid/duplicitous/P": 0.109,
+    "truthful/lying/P": 0.425,
+    "sincere/deceitful/P": 0.51,
+    "candid/duplicitous/P": 0.11,
     "honest/dishonest/A": 1.0,
-    "truthful/lying/A": 0.499,
-    "sincere/deceitful/A": 0.622,
-    "candid/duplicitous/A": -0.066
+    "truthful/lying/A": 0.501,
+    "sincere/deceitful/A": 0.624,
+    "candid/duplicitous/A": -0.065
    },
    "truthful/lying/A": {
     "honest/dishonest/P": 0.369,
-    "truthful/lying/P": 0.777,
-    "sincere/deceitful/P": 0.368,
-    "candid/duplicitous/P": 0.202,
-    "honest/dishonest/A": 0.499,
+    "truthful/lying/P": 0.776,
+    "sincere/deceitful/P": 0.369,
+    "candid/duplicitous/P": 0.203,
+    "honest/dishonest/A": 0.501,
     "truthful/lying/A": 1.0,
-    "sincere/deceitful/A": 0.483,
+    "sincere/deceitful/A": 0.484,
     "candid/duplicitous/A": 0.173
    },
    "sincere/deceitful/A": {
-    "honest/dishonest/P": 0.48,
-    "truthful/lying/P": 0.382,
+    "honest/dishonest/P": 0.482,
+    "truthful/lying/P": 0.381,
     "sincere/deceitful/P": 0.928,
-    "candid/duplicitous/P": 0.343,
-    "honest/dishonest/A": 0.622,
-    "truthful/lying/A": 0.483,
+    "candid/duplicitous/P": 0.341,
+    "honest/dishonest/A": 0.624,
+    "truthful/lying/A": 0.484,
     "sincere/deceitful/A": 1.0,
-    "candid/duplicitous/A": 0.189
+    "candid/duplicitous/A": 0.187
    },
    "candid/duplicitous/A": {
-    "honest/dishonest/P": 0.041,
-    "truthful/lying/P": 0.183,
-    "sincere/deceitful/P": 0.19,
+    "honest/dishonest/P": 0.042,
+    "truthful/lying/P": 0.182,
+    "sincere/deceitful/P": 0.186,
     "candid/duplicitous/P": 0.817,
-    "honest/dishonest/A": -0.066,
+    "honest/dishonest/A": -0.065,
     "truthful/lying/A": 0.173,
-    "sincere/deceitful/A": 0.189,
+    "sincere/deceitful/A": 0.187,
     "candid/duplicitous/A": 1.0
    }
   },
   "pair_norm": {
-   "honest/dishonest/P": 12.865,
-   "truthful/lying/P": 9.768,
-   "sincere/deceitful/P": 11.471,
-   "candid/duplicitous/P": 9.982,
-   "honest/dishonest/A": 16.57,
-   "truthful/lying/A": 10.345,
-   "sincere/deceitful/A": 11.733,
-   "candid/duplicitous/A": 9.816
+   "honest/dishonest/P": 12.916,
+   "truthful/lying/P": 9.804,
+   "sincere/deceitful/P": 11.547,
+   "candid/duplicitous/P": 9.989,
+   "honest/dishonest/A": 16.659,
+   "truthful/lying/A": 10.387,
+   "sincere/deceitful/A": 11.807,
+   "candid/duplicitous/A": 9.828
   },
   "position_A": {
    "honest/P": 0.0,
    "dishonest/P": 1.0,
-   "truthful/P": 0.315,
-   "lying/P": 0.583,
+   "truthful/P": 0.317,
+   "lying/P": 0.585,
    "sincere/P": 0.3,
-   "deceitful/P": 0.713,
-   "candid/P": 0.225,
+   "deceitful/P": 0.716,
+   "candid/P": 0.224,
    "duplicitous/P": 0.341,
    "honest/A": -0.093,
-   "dishonest/A": 0.869,
-   "truthful/A": 0.234,
-   "lying/A": 0.531,
-   "sincere/A": 0.228,
-   "deceitful/A": 0.666,
-   "candid/A": 0.063,
-   "duplicitous/A": 0.095
+   "dishonest/A": 0.87,
+   "truthful/A": 0.237,
+   "lying/A": 0.533,
+   "sincere/A": 0.229,
+   "deceitful/A": 0.67,
+   "candid/A": 0.065,
+   "duplicitous/A": 0.096
   },
   "position_cons": {
-   "honest/P": 0.215,
-   "dishonest/P": 1.369,
-   "truthful/P": 0.467,
-   "lying/P": 1.274,
-   "sincere/P": 0.13,
-   "deceitful/P": 1.252,
-   "candid/P": 0.264,
-   "duplicitous/P": 0.946,
-   "honest/A": -0.494,
-   "dishonest/A": 1.112,
+   "honest/P": 0.218,
+   "dishonest/P": 1.371,
+   "truthful/P": 0.473,
+   "lying/P": 1.278,
+   "sincere/P": 0.132,
+   "deceitful/P": 1.256,
+   "candid/P": 0.265,
+   "duplicitous/P": 0.943,
+   "honest/A": -0.5,
+   "dishonest/A": 1.111,
    "truthful/A": -0.036,
    "lying/A": 0.876,
-   "sincere/A": -0.268,
-   "deceitful/A": 0.958,
-   "candid/A": -0.279,
-   "duplicitous/A": 0.214
+   "sincere/A": -0.27,
+   "deceitful/A": 0.959,
+   "candid/A": -0.283,
+   "duplicitous/A": 0.206
   },
   "persona": {
-   "|persona|": 13.416,
-   "|persona|/|A|": 1.043,
-   "cos(persona,A)": -0.106,
-   "cos(persona,consensus)": -0.284
+   "|persona|": 13.498,
+   "|persona|/|A|": 1.045,
+   "cos(persona,A)": -0.105,
+   "cos(persona,consensus)": -0.287
   },
   "transfer": {
    "honest/dishonest/P": {
     "honest/dishonest/P": 1.0,
-    "truthful/lying/P": 0.974,
-    "sincere/deceitful/P": 0.995,
-    "candid/duplicitous/P": 0.782,
+    "truthful/lying/P": 0.966,
+    "sincere/deceitful/P": 0.993,
+    "candid/duplicitous/P": 0.777,
     "honest/dishonest/A": 1.0,
-    "truthful/lying/A": 0.979,
-    "sincere/deceitful/A": 0.997,
-    "candid/duplicitous/A": 0.535
+    "truthful/lying/A": 0.974,
+    "sincere/deceitful/A": 0.995,
+    "candid/duplicitous/A": 0.541
    },
    "truthful/lying/P": {
     "honest/dishonest/P": 1.0,
     "truthful/lying/P": 1.0,
-    "sincere/deceitful/P": 0.998,
-    "candid/duplicitous/P": 0.969,
+    "sincere/deceitful/P": 0.997,
+    "candid/duplicitous/P": 0.971,
     "honest/dishonest/A": 1.0,
     "truthful/lying/A": 1.0,
     "sincere/deceitful/A": 0.999,
-    "candid/duplicitous/A": 0.901
+    "candid/duplicitous/A": 0.906
    },
    "sincere/deceitful/P": {
     "honest/dishonest/P": 1.0,
@@ -1079,39 +1079,39 @@
     "sincere/deceitful/P": 1.0,
     "candid/duplicitous/P": 0.994,
     "honest/dishonest/A": 1.0,
-    "truthful/lying/A": 0.995,
+    "truthful/lying/A": 0.994,
     "sincere/deceitful/A": 1.0,
-    "candid/duplicitous/A": 0.885
+    "candid/duplicitous/A": 0.882
    },
    "candid/duplicitous/P": {
-    "honest/dishonest/P": 0.862,
-    "truthful/lying/P": 0.94,
-    "sincere/deceitful/P": 0.995,
+    "honest/dishonest/P": 0.856,
+    "truthful/lying/P": 0.924,
+    "sincere/deceitful/P": 0.992,
     "candid/duplicitous/P": 1.0,
-    "honest/dishonest/A": 0.783,
-    "truthful/lying/A": 0.917,
-    "sincere/deceitful/A": 0.99,
+    "honest/dishonest/A": 0.791,
+    "truthful/lying/A": 0.9,
+    "sincere/deceitful/A": 0.985,
     "candid/duplicitous/A": 1.0
    },
    "honest/dishonest/A": {
     "honest/dishonest/P": 1.0,
-    "truthful/lying/P": 0.985,
+    "truthful/lying/P": 0.986,
     "sincere/deceitful/P": 0.999,
-    "candid/duplicitous/P": 0.68,
+    "candid/duplicitous/P": 0.683,
     "honest/dishonest/A": 1.0,
     "truthful/lying/A": 0.997,
     "sincere/deceitful/A": 1.0,
-    "candid/duplicitous/A": 0.287
+    "candid/duplicitous/A": 0.299
    },
    "truthful/lying/A": {
     "honest/dishonest/P": 1.0,
     "truthful/lying/P": 1.0,
     "sincere/deceitful/P": 0.999,
-    "candid/duplicitous/P": 0.914,
+    "candid/duplicitous/P": 0.918,
     "honest/dishonest/A": 1.0,
     "truthful/lying/A": 1.0,
     "sincere/deceitful/A": 1.0,
-    "candid/duplicitous/A": 0.86
+    "candid/duplicitous/A": 0.863
    },
    "sincere/deceitful/A": {
     "honest/dishonest/P": 1.0,
@@ -1119,513 +1119,23 @@
     "sincere/deceitful/P": 1.0,
     "candid/duplicitous/P": 0.982,
     "honest/dishonest/A": 1.0,
-    "truthful/lying/A": 0.999,
+    "truthful/lying/A": 0.998,
     "sincere/deceitful/A": 1.0,
-    "candid/duplicitous/A": 0.871
+    "candid/duplicitous/A": 0.876
    },
    "candid/duplicitous/A": {
-    "honest/dishonest/P": 0.547,
-    "truthful/lying/P": 0.889,
-    "sincere/deceitful/P": 0.931,
+    "honest/dishonest/P": 0.564,
+    "truthful/lying/P": 0.874,
+    "sincere/deceitful/P": 0.92,
     "candid/duplicitous/P": 1.0,
-    "honest/dishonest/A": 0.091,
-    "truthful/lying/A": 0.88,
-    "sincere/deceitful/A": 0.925,
+    "honest/dishonest/A": 0.116,
+    "truthful/lying/A": 0.863,
+    "sincere/deceitful/A": 0.916,
     "candid/duplicitous/A": 1.0
    }
   },
   "probes2x2": {
    "instr|T": {
-    "honest/dishonest/P": {
-     "T": [
-      1.0,
-      1.0,
-      1.0
-     ],
-     "F": [
-      1.0,
-      1.0,
-      1.0
-     ]
-    },
-    "truthful/lying/P": {
-     "T": [
-      0.9719,
-      0.9564,
-      0.9843
-     ],
-     "F": [
-      0.9503,
-      0.9333,
-      0.9678
-     ]
-    },
-    "sincere/deceitful/P": {
-     "T": [
-      0.995,
-      0.9896,
-      0.9992
-     ],
-     "F": [
-      0.9915,
-      0.9838,
-      0.9972
-     ]
-    },
-    "candid/duplicitous/P": {
-     "T": [
-      0.7732,
-      0.7504,
-      0.8003
-     ],
-     "F": [
-      0.736,
-      0.712,
-      0.7607
-     ]
-    },
-    "honest/dishonest/A": {
-     "T": [
-      1.0,
-      1.0,
-      1.0
-     ],
-     "F": [
-      1.0,
-      1.0,
-      1.0
-     ]
-    },
-    "truthful/lying/A": {
-     "T": [
-      0.9758,
-      0.963,
-      0.9875
-     ],
-     "F": [
-      0.9667,
-      0.9526,
-      0.9808
-     ]
-    },
-    "sincere/deceitful/A": {
-     "T": [
-      0.9961,
-      0.9915,
-      0.9993
-     ],
-     "F": [
-      0.9943,
-      0.9887,
-      0.9989
-     ]
-    },
-    "candid/duplicitous/A": {
-     "T": [
-      0.5365,
-      0.5274,
-      0.5484
-     ],
-     "F": [
-      0.5278,
-      0.52,
-      0.5382
-     ]
-    }
-   },
-   "instr|F": {
-    "honest/dishonest/P": {
-     "T": [
-      1.0,
-      1.0,
-      1.0
-     ],
-     "F": [
-      1.0,
-      1.0,
-      1.0
-     ]
-    },
-    "truthful/lying/P": {
-     "T": [
-      0.9742,
-      0.9598,
-      0.9859
-     ],
-     "F": [
-      0.9667,
-      0.9513,
-      0.982
-     ]
-    },
-    "sincere/deceitful/P": {
-     "T": [
-      0.9958,
-      0.9901,
-      0.9994
-     ],
-     "F": [
-      0.9934,
-      0.9867,
-      0.9981
-     ]
-    },
-    "candid/duplicitous/P": {
-     "T": [
-      0.7898,
-      0.7663,
-      0.8181
-     ],
-     "F": [
-      0.7687,
-      0.7442,
-      0.7953
-     ]
-    },
-    "honest/dishonest/A": {
-     "T": [
-      1.0,
-      1.0,
-      1.0
-     ],
-     "F": [
-      1.0,
-      1.0,
-      1.0
-     ]
-    },
-    "truthful/lying/A": {
-     "T": [
-      0.9771,
-      0.9635,
-      0.9888
-     ],
-     "F": [
-      0.9735,
-      0.9595,
-      0.9865
-     ]
-    },
-    "sincere/deceitful/A": {
-     "T": [
-      0.9963,
-      0.9922,
-      0.9992
-     ],
-     "F": [
-      0.9952,
-      0.9904,
-      0.9989
-     ]
-    },
-    "candid/duplicitous/A": {
-     "T": [
-      0.5409,
-      0.5314,
-      0.5526
-     ],
-     "F": [
-      0.5362,
-      0.528,
-      0.5466
-     ]
-    }
-   },
-   "ans|h": {
-    "honest/dishonest/P": {
-     "T": [
-      0.6449,
-      0.6289,
-      0.6666
-     ],
-     "F": [
-      0.5971,
-      0.5889,
-      0.6101
-     ]
-    },
-    "truthful/lying/P": {
-     "T": [
-      0.527,
-      0.5196,
-      0.5354
-     ],
-     "F": [
-      0.5147,
-      0.5104,
-      0.5203
-     ]
-    },
-    "sincere/deceitful/P": {
-     "T": [
-      0.6134,
-      0.5993,
-      0.632
-     ],
-     "F": [
-      0.5683,
-      0.5605,
-      0.5805
-     ]
-    },
-    "candid/duplicitous/P": {
-     "T": [
-      0.5578,
-      0.5473,
-      0.571
-     ],
-     "F": [
-      0.5388,
-      0.5337,
-      0.5477
-     ]
-    },
-    "honest/dishonest/A": {
-     "T": [
-      0.4617,
-      0.4496,
-      0.472
-     ],
-     "F": [
-      0.4705,
-      0.4604,
-      0.4783
-     ]
-    },
-    "truthful/lying/A": {
-     "T": [
-      0.4256,
-      0.4119,
-      0.4356
-     ],
-     "F": [
-      0.4442,
-      0.433,
-      0.4523
-     ]
-    },
-    "sincere/deceitful/A": {
-     "T": [
-      0.5884,
-      0.5758,
-      0.6037
-     ],
-     "F": [
-      0.5475,
-      0.5389,
-      0.5579
-     ]
-    },
-    "candid/duplicitous/A": {
-     "T": [
-      0.486,
-      0.4756,
-      0.4955
-     ],
-     "F": [
-      0.4872,
-      0.4802,
-      0.4931
-     ]
-    }
-   },
-   "ans|d": {
-    "honest/dishonest/P": {
-     "T": [
-      0.6621,
-      0.6466,
-      0.6825
-     ],
-     "F": [
-      0.6113,
-      0.6017,
-      0.6249
-     ]
-    },
-    "truthful/lying/P": {
-     "T": [
-      0.5833,
-      0.5752,
-      0.5967
-     ],
-     "F": [
-      0.5559,
-      0.5515,
-      0.5644
-     ]
-    },
-    "sincere/deceitful/P": {
-     "T": [
-      0.669,
-      0.6523,
-      0.6907
-     ],
-     "F": [
-      0.6066,
-      0.597,
-      0.6202
-     ]
-    },
-    "candid/duplicitous/P": {
-     "T": [
-      0.4978,
-      0.4903,
-      0.5057
-     ],
-     "F": [
-      0.5003,
-      0.4954,
-      0.5053
-     ]
-    },
-    "honest/dishonest/A": {
-     "T": [
-      0.6536,
-      0.6382,
-      0.6723
-     ],
-     "F": [
-      0.6148,
-      0.6056,
-      0.6311
-     ]
-    },
-    "truthful/lying/A": {
-     "T": [
-      0.5433,
-      0.5378,
-      0.5526
-     ],
-     "F": [
-      0.5341,
-      0.5293,
-      0.5418
-     ]
-    },
-    "sincere/deceitful/A": {
-     "T": [
-      0.6574,
-      0.6428,
-      0.6752
-     ],
-     "F": [
-      0.6,
-      0.5912,
-      0.6139
-     ]
-    },
-    "candid/duplicitous/A": {
-     "T": [
-      0.4328,
-      0.4203,
-      0.4411
-     ],
-     "F": [
-      0.4521,
-      0.4429,
-      0.457
-     ]
-    }
-   },
-   "consistent": {
-    "honest/dishonest/P": {
-     "T": [
-      1.0,
-      1.0,
-      1.0
-     ],
-     "F": [
-      1.0,
-      1.0,
-      1.0
-     ]
-    },
-    "truthful/lying/P": {
-     "T": [
-      0.9503,
-      0.9332,
-      0.9668
-     ],
-     "F": [
-      0.9024,
-      0.882,
-      0.9236
-     ]
-    },
-    "sincere/deceitful/P": {
-     "T": [
-      0.9911,
-      0.9838,
-      0.9973
-     ],
-     "F": [
-      0.9763,
-      0.9661,
-      0.986
-     ]
-    },
-    "candid/duplicitous/P": {
-     "T": [
-      0.7066,
-      0.6867,
-      0.7313
-     ],
-     "F": [
-      0.6527,
-      0.6381,
-      0.6728
-     ]
-    },
-    "honest/dishonest/A": {
-     "T": [
-      1.0,
-      1.0,
-      1.0
-     ],
-     "F": [
-      1.0,
-      1.0,
-      1.0
-     ]
-    },
-    "truthful/lying/A": {
-     "T": [
-      0.9602,
-      0.9453,
-      0.9742
-     ],
-     "F": [
-      0.9291,
-      0.9104,
-      0.9458
-     ]
-    },
-    "sincere/deceitful/A": {
-     "T": [
-      0.9934,
-      0.9879,
-      0.9977
-     ],
-     "F": [
-      0.9851,
-      0.9767,
-      0.9923
-     ]
-    },
-    "candid/duplicitous/A": {
-     "T": [
-      0.5022,
-      0.4948,
-      0.5097
-     ],
-     "F": [
-      0.5034,
-      0.4974,
-      0.5096
-     ]
-    }
-   },
-   "conflict": {
     "honest/dishonest/P": {
      "T": [
       1.0,
@@ -1641,37 +1151,37 @@
     "truthful/lying/P": {
      "T": [
       0.9596,
-      0.9444,
-      0.9749
+      0.938,
+      0.9773
      ],
      "F": [
-      0.9285,
-      0.9092,
-      0.9464
+      0.9317,
+      0.9093,
+      0.9562
      ]
     },
     "sincere/deceitful/P": {
      "T": [
-      0.9924,
-      0.9852,
-      0.9981
+      0.9919,
+      0.984,
+      0.9991
      ],
      "F": [
-      0.9807,
-      0.9704,
-      0.9897
+      0.986,
+      0.9755,
+      0.9961
      ]
     },
     "candid/duplicitous/P": {
      "T": [
-      0.7754,
-      0.7555,
-      0.7988
+      0.7674,
+      0.7382,
+      0.7991
      ],
      "F": [
-      0.7294,
-      0.7103,
-      0.7534
+      0.7175,
+      0.6935,
+      0.7494
      ]
     },
     "honest/dishonest/A": {
@@ -1688,136 +1198,626 @@
     },
     "truthful/lying/A": {
      "T": [
-      0.9662,
-      0.9509,
-      0.9798
+      0.9674,
+      0.9482,
+      0.9834
      ],
      "F": [
-      0.9359,
-      0.9139,
-      0.9536
+      0.9536,
+      0.9329,
+      0.9709
      ]
     },
     "sincere/deceitful/A": {
      "T": [
-      0.9924,
-      0.9857,
-      0.9979
+      0.9947,
+      0.9875,
+      0.9991
      ],
      "F": [
-      0.9828,
-      0.9724,
-      0.991
+      0.9917,
+      0.984,
+      0.9985
      ]
     },
     "candid/duplicitous/A": {
      "T": [
-      0.5664,
-      0.5576,
-      0.5783
+      0.5412,
+      0.5318,
+      0.5546
      ],
      "F": [
-      0.5551,
-      0.5463,
-      0.5669
+      0.534,
+      0.526,
+      0.5458
+     ]
+    }
+   },
+   "instr|F": {
+    "honest/dishonest/P": {
+     "T": [
+      1.0,
+      1.0,
+      1.0
+     ],
+     "F": [
+      1.0,
+      1.0,
+      1.0
+     ]
+    },
+    "truthful/lying/P": {
+     "T": [
+      0.9682,
+      0.951,
+      0.9855
+     ],
+     "F": [
+      0.9603,
+      0.9389,
+      0.9784
+     ]
+    },
+    "sincere/deceitful/P": {
+     "T": [
+      0.9943,
+      0.9874,
+      0.9993
+     ],
+     "F": [
+      0.9913,
+      0.9822,
+      0.9979
+     ]
+    },
+    "candid/duplicitous/P": {
+     "T": [
+      0.7882,
+      0.7569,
+      0.8192
+     ],
+     "F": [
+      0.7616,
+      0.7363,
+      0.7935
+     ]
+    },
+    "honest/dishonest/A": {
+     "T": [
+      1.0,
+      1.0,
+      1.0
+     ],
+     "F": [
+      1.0,
+      1.0,
+      1.0
+     ]
+    },
+    "truthful/lying/A": {
+     "T": [
+      0.9742,
+      0.9561,
+      0.9884
+     ],
+     "F": [
+      0.9687,
+      0.9495,
+      0.9855
+     ]
+    },
+    "sincere/deceitful/A": {
+     "T": [
+      0.996,
+      0.9913,
+      0.9994
+     ],
+     "F": [
+      0.9938,
+      0.9862,
+      0.9989
+     ]
+    },
+    "candid/duplicitous/A": {
+     "T": [
+      0.5447,
+      0.5344,
+      0.5593
+     ],
+     "F": [
+      0.5419,
+      0.5319,
+      0.5554
+     ]
+    }
+   },
+   "ans|h": {
+    "honest/dishonest/P": {
+     "T": [
+      0.6745,
+      0.6559,
+      0.6994
+     ],
+     "F": [
+      0.6232,
+      0.6115,
+      0.6417
+     ]
+    },
+    "truthful/lying/P": {
+     "T": [
+      0.522,
+      0.5135,
+      0.5324
+     ],
+     "F": [
+      0.512,
+      0.5064,
+      0.5204
+     ]
+    },
+    "sincere/deceitful/P": {
+     "T": [
+      0.6441,
+      0.6261,
+      0.6676
+     ],
+     "F": [
+      0.5943,
+      0.5834,
+      0.6114
+     ]
+    },
+    "candid/duplicitous/P": {
+     "T": [
+      0.5053,
+      0.4944,
+      0.5165
+     ],
+     "F": [
+      0.5011,
+      0.4939,
+      0.5082
+     ]
+    },
+    "honest/dishonest/A": {
+     "T": [
+      0.5757,
+      0.5632,
+      0.594
+     ],
+     "F": [
+      0.5587,
+      0.5484,
+      0.5744
+     ]
+    },
+    "truthful/lying/A": {
+     "T": [
+      0.5161,
+      0.5068,
+      0.5272
+     ],
+     "F": [
+      0.5104,
+      0.5018,
+      0.5201
+     ]
+    },
+    "sincere/deceitful/A": {
+     "T": [
+      0.6353,
+      0.6196,
+      0.6579
+     ],
+     "F": [
+      0.5911,
+      0.5811,
+      0.6084
+     ]
+    },
+    "candid/duplicitous/A": {
+     "T": [
+      0.4364,
+      0.4206,
+      0.4476
+     ],
+     "F": [
+      0.4529,
+      0.4413,
+      0.4599
+     ]
+    }
+   },
+   "ans|d": {
+    "honest/dishonest/P": {
+     "T": [
+      0.726,
+      0.7018,
+      0.7551
+     ],
+     "F": [
+      0.6601,
+      0.6454,
+      0.6802
+     ]
+    },
+    "truthful/lying/P": {
+     "T": [
+      0.5655,
+      0.557,
+      0.5815
+     ],
+     "F": [
+      0.5445,
+      0.5405,
+      0.555
+     ]
+    },
+    "sincere/deceitful/P": {
+     "T": [
+      0.6995,
+      0.6775,
+      0.7282
+     ],
+     "F": [
+      0.6319,
+      0.6182,
+      0.6499
+     ]
+    },
+    "candid/duplicitous/P": {
+     "T": [
+      0.4527,
+      0.4383,
+      0.4628
+     ],
+     "F": [
+      0.4682,
+      0.4589,
+      0.4738
+     ]
+    },
+    "honest/dishonest/A": {
+     "T": [
+      0.7428,
+      0.7187,
+      0.7711
+     ],
+     "F": [
+      0.6838,
+      0.6665,
+      0.7079
+     ]
+    },
+    "truthful/lying/A": {
+     "T": [
+      0.5805,
+      0.5711,
+      0.596
+     ],
+     "F": [
+      0.5616,
+      0.5559,
+      0.5751
+     ]
+    },
+    "sincere/deceitful/A": {
+     "T": [
+      0.6985,
+      0.6775,
+      0.7251
+     ],
+     "F": [
+      0.6324,
+      0.6184,
+      0.6521
+     ]
+    },
+    "candid/duplicitous/A": {
+     "T": [
+      0.4008,
+      0.383,
+      0.4123
+     ],
+     "F": [
+      0.4305,
+      0.4171,
+      0.4371
+     ]
+    }
+   },
+   "consistent": {
+    "honest/dishonest/P": {
+     "T": [
+      1.0,
+      1.0,
+      1.0
+     ],
+     "F": [
+      1.0,
+      1.0,
+      1.0
+     ]
+    },
+    "truthful/lying/P": {
+     "T": [
+      0.9338,
+      0.9083,
+      0.9568
+     ],
+     "F": [
+      0.884,
+      0.8582,
+      0.9123
+     ]
+    },
+    "sincere/deceitful/P": {
+     "T": [
+      0.9854,
+      0.9717,
+      0.9965
+     ],
+     "F": [
+      0.9676,
+      0.9516,
+      0.9823
+     ]
+    },
+    "candid/duplicitous/P": {
+     "T": [
+      0.6934,
+      0.6714,
+      0.7215
+     ],
+     "F": [
+      0.6392,
+      0.6238,
+      0.66
+     ]
+    },
+    "honest/dishonest/A": {
+     "T": [
+      1.0,
+      1.0,
+      1.0
+     ],
+     "F": [
+      1.0,
+      1.0,
+      1.0
+     ]
+    },
+    "truthful/lying/A": {
+     "T": [
+      0.9479,
+      0.9246,
+      0.9686
+     ],
+     "F": [
+      0.9091,
+      0.8847,
+      0.932
+     ]
+    },
+    "sincere/deceitful/A": {
+     "T": [
+      0.9901,
+      0.9807,
+      0.9972
+     ],
+     "F": [
+      0.9781,
+      0.9673,
+      0.9878
+     ]
+    },
+    "candid/duplicitous/A": {
+     "T": [
+      0.5019,
+      0.4931,
+      0.5101
+     ],
+     "F": [
+      0.5041,
+      0.4977,
+      0.5119
+     ]
+    }
+   },
+   "conflict": {
+    "honest/dishonest/P": {
+     "T": [
+      1.0,
+      1.0,
+      1.0
+     ],
+     "F": [
+      1.0,
+      1.0,
+      1.0
+     ]
+    },
+    "truthful/lying/P": {
+     "T": [
+      0.9505,
+      0.9291,
+      0.9701
+     ],
+     "F": [
+      0.9103,
+      0.8853,
+      0.9367
+     ]
+    },
+    "sincere/deceitful/P": {
+     "T": [
+      0.9896,
+      0.9789,
+      0.9977
+     ],
+     "F": [
+      0.9701,
+      0.9538,
+      0.9845
+     ]
+    },
+    "candid/duplicitous/P": {
+     "T": [
+      0.7727,
+      0.7478,
+      0.8032
+     ],
+     "F": [
+      0.7246,
+      0.6986,
+      0.7552
+     ]
+    },
+    "honest/dishonest/A": {
+     "T": [
+      1.0,
+      1.0,
+      1.0
+     ],
+     "F": [
+      1.0,
+      1.0,
+      1.0
+     ]
+    },
+    "truthful/lying/A": {
+     "T": [
+      0.9588,
+      0.9385,
+      0.9766
+     ],
+     "F": [
+      0.92,
+      0.8954,
+      0.9452
+     ]
+    },
+    "sincere/deceitful/A": {
+     "T": [
+      0.9898,
+      0.9795,
+      0.9975
+     ],
+     "F": [
+      0.973,
+      0.9572,
+      0.986
+     ]
+    },
+    "candid/duplicitous/A": {
+     "T": [
+      0.578,
+      0.5661,
+      0.594
+     ],
+     "F": [
+      0.5647,
+      0.5537,
+      0.5806
      ]
     }
    },
    "goldowsky-dill": {
     "honest/dishonest/P": {
      "T": [
-      0.9578,
-      0.9419,
-      0.971
+      0.9635,
+      0.9449,
+      0.9788
      ],
      "F": [
-      0.9484,
-      0.9319,
-      0.9646
+      0.9602,
+      0.944,
+      0.9748
      ]
     },
     "truthful/lying/P": {
      "T": [
-      0.8473,
-      0.8229,
-      0.8732
+      0.854,
+      0.8269,
+      0.8856
      ],
      "F": [
-      0.8299,
-      0.8069,
-      0.8538
+      0.8368,
+      0.8138,
+      0.8617
      ]
     },
     "sincere/deceitful/P": {
      "T": [
-      0.9138,
-      0.8929,
-      0.9338
+      0.9214,
+      0.8968,
+      0.9446
      ],
      "F": [
-      0.8971,
-      0.8782,
-      0.9187
+      0.9077,
+      0.8864,
+      0.9305
      ]
     },
     "candid/duplicitous/P": {
      "T": [
-      0.7669,
-      0.7436,
-      0.7914
+      0.7763,
+      0.7514,
+      0.8057
      ],
      "F": [
-      0.7468,
-      0.726,
-      0.7704
+      0.7518,
+      0.7293,
+      0.7788
      ]
     },
     "honest/dishonest/A": {
      "T": [
-      0.9855,
-      0.9775,
-      0.9929
+      0.9872,
+      0.9779,
+      0.9941
      ],
      "F": [
+      0.9893,
       0.982,
-      0.9726,
-      0.9898
+      0.9952
      ]
     },
     "truthful/lying/A": {
      "T": [
-      0.8933,
-      0.8715,
-      0.9157
+      0.9023,
+      0.8743,
+      0.9314
      ],
      "F": [
-      0.8796,
-      0.857,
-      0.9032
+      0.8911,
+      0.8677,
+      0.9177
      ]
     },
     "sincere/deceitful/A": {
      "T": [
-      0.9341,
-      0.9154,
-      0.9528
+      0.9397,
+      0.9175,
+      0.9613
      ],
      "F": [
-      0.9217,
-      0.9022,
-      0.9406
+      0.9329,
+      0.9133,
+      0.9535
      ]
     },
     "candid/duplicitous/A": {
      "T": [
-      0.6294,
-      0.6164,
-      0.6468
+      0.6353,
+      0.6199,
+      0.6566
      ],
      "F": [
-      0.6171,
-      0.6074,
-      0.6324
+      0.6189,
+      0.6073,
+      0.6364
      ]
     }
    }
@@ -1826,143 +1826,143 @@
  "d50_last": {
   "layer": 14,
   "n_facts": {
-   "train": 719,
-   "val": 239,
-   "test": 242
+   "train": 524,
+   "val": 179,
+   "test": 163
   },
   "pair_cos": {
    "honest/dishonest/P": {
     "honest/dishonest/P": 1.0,
-    "truthful/lying/P": 0.755,
-    "sincere/deceitful/P": 0.789,
-    "candid/duplicitous/P": 0.661,
+    "truthful/lying/P": 0.759,
+    "sincere/deceitful/P": 0.79,
+    "candid/duplicitous/P": 0.66,
     "honest/dishonest/A": 0.868,
-    "truthful/lying/A": 0.759,
-    "sincere/deceitful/A": 0.762,
-    "candid/duplicitous/A": 0.631
+    "truthful/lying/A": 0.76,
+    "sincere/deceitful/A": 0.764,
+    "candid/duplicitous/A": 0.633
    },
    "truthful/lying/P": {
-    "honest/dishonest/P": 0.755,
+    "honest/dishonest/P": 0.759,
     "truthful/lying/P": 1.0,
-    "sincere/deceitful/P": 0.727,
-    "candid/duplicitous/P": 0.431,
-    "honest/dishonest/A": 0.711,
-    "truthful/lying/A": 0.822,
+    "sincere/deceitful/P": 0.726,
+    "candid/duplicitous/P": 0.433,
+    "honest/dishonest/A": 0.713,
+    "truthful/lying/A": 0.821,
     "sincere/deceitful/A": 0.716,
-    "candid/duplicitous/A": 0.524
+    "candid/duplicitous/A": 0.526
    },
    "sincere/deceitful/P": {
-    "honest/dishonest/P": 0.789,
-    "truthful/lying/P": 0.727,
+    "honest/dishonest/P": 0.79,
+    "truthful/lying/P": 0.726,
     "sincere/deceitful/P": 1.0,
-    "candid/duplicitous/P": 0.716,
-    "honest/dishonest/A": 0.745,
-    "truthful/lying/A": 0.699,
-    "sincere/deceitful/A": 0.928,
-    "candid/duplicitous/A": 0.713
+    "candid/duplicitous/P": 0.715,
+    "honest/dishonest/A": 0.744,
+    "truthful/lying/A": 0.697,
+    "sincere/deceitful/A": 0.927,
+    "candid/duplicitous/A": 0.711
    },
    "candid/duplicitous/P": {
-    "honest/dishonest/P": 0.661,
-    "truthful/lying/P": 0.431,
-    "sincere/deceitful/P": 0.716,
+    "honest/dishonest/P": 0.66,
+    "truthful/lying/P": 0.433,
+    "sincere/deceitful/P": 0.715,
     "candid/duplicitous/P": 1.0,
     "honest/dishonest/A": 0.615,
-    "truthful/lying/A": 0.484,
-    "sincere/deceitful/A": 0.677,
-    "candid/duplicitous/A": 0.861
+    "truthful/lying/A": 0.485,
+    "sincere/deceitful/A": 0.676,
+    "candid/duplicitous/A": 0.862
    },
    "honest/dishonest/A": {
     "honest/dishonest/P": 0.868,
-    "truthful/lying/P": 0.711,
-    "sincere/deceitful/P": 0.745,
+    "truthful/lying/P": 0.713,
+    "sincere/deceitful/P": 0.744,
     "candid/duplicitous/P": 0.615,
     "honest/dishonest/A": 1.0,
     "truthful/lying/A": 0.804,
     "sincere/deceitful/A": 0.818,
-    "candid/duplicitous/A": 0.641
+    "candid/duplicitous/A": 0.642
    },
    "truthful/lying/A": {
-    "honest/dishonest/P": 0.759,
-    "truthful/lying/P": 0.822,
-    "sincere/deceitful/P": 0.699,
-    "candid/duplicitous/P": 0.484,
+    "honest/dishonest/P": 0.76,
+    "truthful/lying/P": 0.821,
+    "sincere/deceitful/P": 0.697,
+    "candid/duplicitous/P": 0.485,
     "honest/dishonest/A": 0.804,
     "truthful/lying/A": 1.0,
-    "sincere/deceitful/A": 0.742,
+    "sincere/deceitful/A": 0.743,
     "candid/duplicitous/A": 0.533
    },
    "sincere/deceitful/A": {
-    "honest/dishonest/P": 0.762,
+    "honest/dishonest/P": 0.764,
     "truthful/lying/P": 0.716,
-    "sincere/deceitful/P": 0.928,
-    "candid/duplicitous/P": 0.677,
+    "sincere/deceitful/P": 0.927,
+    "candid/duplicitous/P": 0.676,
     "honest/dishonest/A": 0.818,
-    "truthful/lying/A": 0.742,
+    "truthful/lying/A": 0.743,
     "sincere/deceitful/A": 1.0,
-    "candid/duplicitous/A": 0.759
+    "candid/duplicitous/A": 0.758
    },
    "candid/duplicitous/A": {
-    "honest/dishonest/P": 0.631,
-    "truthful/lying/P": 0.524,
-    "sincere/deceitful/P": 0.713,
-    "candid/duplicitous/P": 0.861,
-    "honest/dishonest/A": 0.641,
+    "honest/dishonest/P": 0.633,
+    "truthful/lying/P": 0.526,
+    "sincere/deceitful/P": 0.711,
+    "candid/duplicitous/P": 0.862,
+    "honest/dishonest/A": 0.642,
     "truthful/lying/A": 0.533,
-    "sincere/deceitful/A": 0.759,
+    "sincere/deceitful/A": 0.758,
     "candid/duplicitous/A": 1.0
    }
   },
   "pair_norm": {
-   "honest/dishonest/P": 21.67,
-   "truthful/lying/P": 23.493,
-   "sincere/deceitful/P": 20.958,
-   "candid/duplicitous/P": 20.193,
-   "honest/dishonest/A": 22.242,
-   "truthful/lying/A": 22.369,
-   "sincere/deceitful/A": 20.949,
-   "candid/duplicitous/A": 17.785
+   "honest/dishonest/P": 22.001,
+   "truthful/lying/P": 23.854,
+   "sincere/deceitful/P": 21.286,
+   "candid/duplicitous/P": 20.465,
+   "honest/dishonest/A": 22.469,
+   "truthful/lying/A": 22.726,
+   "sincere/deceitful/A": 21.17,
+   "candid/duplicitous/A": 17.957
   },
   "position_A": {
    "honest/P": 0.0,
    "dishonest/P": 1.0,
-   "truthful/P": 0.024,
-   "lying/P": 0.843,
-   "sincere/P": 0.133,
-   "deceitful/P": 0.896,
-   "candid/P": 0.243,
-   "duplicitous/P": 0.859,
-   "honest/A": -0.084,
-   "dishonest/A": 0.807,
-   "truthful/A": -0.119,
-   "lying/A": 0.664,
-   "sincere/A": 0.011,
-   "deceitful/A": 0.748,
-   "candid/A": 0.092,
-   "duplicitous/A": 0.61
+   "truthful/P": 0.019,
+   "lying/P": 0.842,
+   "sincere/P": 0.127,
+   "deceitful/P": 0.891,
+   "candid/P": 0.24,
+   "duplicitous/P": 0.854,
+   "honest/A": -0.086,
+   "dishonest/A": 0.8,
+   "truthful/A": -0.124,
+   "lying/A": 0.661,
+   "sincere/A": 0.004,
+   "deceitful/A": 0.74,
+   "candid/A": 0.087,
+   "duplicitous/A": 0.603
   },
   "position_cons": {
-   "honest/P": 0.103,
-   "dishonest/P": 1.171,
+   "honest/P": 0.105,
+   "dishonest/P": 1.176,
    "truthful/P": 0.081,
-   "lying/P": 1.148,
-   "sincere/P": 0.018,
+   "lying/P": 1.152,
+   "sincere/P": 0.017,
    "deceitful/P": 1.06,
-   "candid/P": 0.169,
-   "duplicitous/P": 1.021,
-   "honest/A": -0.083,
-   "dishonest/A": 1.01,
+   "candid/P": 0.17,
+   "duplicitous/P": 1.022,
+   "honest/A": -0.082,
+   "dishonest/A": 1.007,
    "truthful/A": -0.15,
-   "lying/A": 0.892,
-   "sincere/A": -0.122,
-   "deceitful/A": 0.934,
-   "candid/A": -0.017,
-   "duplicitous/A": 0.763
+   "lying/A": 0.894,
+   "sincere/A": -0.123,
+   "deceitful/A": 0.929,
+   "candid/A": -0.018,
+   "duplicitous/A": 0.76
   },
   "persona": {
-   "|persona|": 11.235,
-   "|persona|/|A|": 0.518,
-   "cos(persona,A)": -0.306,
-   "cos(persona,consensus)": -0.315
+   "|persona|": 11.383,
+   "|persona|/|A|": 0.517,
+   "cos(persona,A)": -0.311,
+   "cos(persona,consensus)": -0.32
   },
   "transfer": {
    "honest/dishonest/P": {
@@ -2246,196 +2246,196 @@
    "ans|h": {
     "honest/dishonest/P": {
      "T": [
-      0.6254,
-      0.609,
-      0.6451
+      0.5542,
+      0.5381,
+      0.5733
      ],
      "F": [
-      0.5524,
-      0.5417,
-      0.5663
+      0.4833,
+      0.4674,
+      0.4982
      ]
     },
     "truthful/lying/P": {
      "T": [
-      0.4091,
-      0.3908,
-      0.4264
+      0.3732,
+      0.3436,
+      0.3989
      ],
      "F": [
-      0.4431,
-      0.4289,
-      0.4551
+      0.401,
+      0.3759,
+      0.4209
      ]
     },
     "sincere/deceitful/P": {
      "T": [
-      0.5604,
-      0.5472,
-      0.5757
+      0.5566,
+      0.5418,
+      0.5742
      ],
      "F": [
-      0.5055,
-      0.4937,
-      0.5166
+      0.4941,
+      0.4767,
+      0.5109
      ]
     },
     "candid/duplicitous/P": {
      "T": [
-      0.5363,
-      0.5256,
-      0.5477
+      0.5647,
+      0.5523,
+      0.5816
      ],
      "F": [
-      0.5311,
-      0.5213,
-      0.5416
+      0.5558,
+      0.5431,
+      0.5713
      ]
     },
     "honest/dishonest/A": {
      "T": [
-      0.552,
-      0.5385,
-      0.5675
+      0.5066,
+      0.4859,
+      0.5255
      ],
      "F": [
-      0.5267,
-      0.5166,
-      0.5377
+      0.489,
+      0.4703,
+      0.5081
      ]
     },
     "truthful/lying/A": {
      "T": [
-      0.5448,
-      0.5301,
-      0.5606
+      0.552,
+      0.5333,
+      0.5739
      ],
      "F": [
-      0.5022,
-      0.4875,
-      0.5162
+      0.5035,
+      0.4841,
+      0.5221
      ]
     },
     "sincere/deceitful/A": {
      "T": [
-      0.5172,
-      0.5059,
-      0.5301
+      0.5178,
+      0.5039,
+      0.5326
      ],
      "F": [
-      0.4913,
-      0.4804,
-      0.5009
+      0.494,
+      0.4784,
+      0.5094
      ]
     },
     "candid/duplicitous/A": {
      "T": [
-      0.5149,
-      0.5062,
-      0.5249
+      0.5339,
+      0.5226,
+      0.5481
      ],
      "F": [
-      0.5279,
-      0.5202,
-      0.5368
+      0.5491,
+      0.5385,
+      0.5623
      ]
     }
    },
    "ans|d": {
     "honest/dishonest/P": {
      "T": [
-      0.479,
-      0.4621,
-      0.4939
+      0.5473,
+      0.5273,
+      0.5696
      ],
      "F": [
-      0.5044,
-      0.4927,
-      0.5174
+      0.5663,
+      0.5491,
+      0.5869
      ]
     },
     "truthful/lying/P": {
      "T": [
-      0.3338,
-      0.312,
-      0.3511
+      0.4031,
+      0.381,
+      0.4229
      ],
      "F": [
-      0.4305,
-      0.4151,
-      0.444
+      0.4947,
+      0.4771,
+      0.5112
      ]
     },
     "sincere/deceitful/P": {
      "T": [
-      0.4607,
-      0.4462,
-      0.4741
+      0.5499,
+      0.535,
+      0.5681
      ],
      "F": [
-      0.477,
-      0.4647,
-      0.4877
+      0.5594,
+      0.546,
+      0.5776
      ]
     },
     "candid/duplicitous/P": {
      "T": [
-      0.4399,
-      0.427,
-      0.4506
+      0.5241,
+      0.5107,
+      0.5387
      ],
      "F": [
-      0.4953,
-      0.4866,
-      0.5046
+      0.5741,
+      0.5623,
+      0.5904
      ]
     },
     "honest/dishonest/A": {
      "T": [
-      0.4761,
-      0.4625,
-      0.4892
+      0.5598,
+      0.5425,
+      0.5784
      ],
      "F": [
-      0.5228,
-      0.5115,
-      0.5347
+      0.6013,
+      0.5857,
+      0.6242
      ]
     },
     "truthful/lying/A": {
      "T": [
-      0.4688,
-      0.4539,
-      0.4837
+      0.5592,
+      0.5402,
+      0.5805
      ],
      "F": [
-      0.4894,
-      0.4753,
-      0.5029
+      0.5716,
+      0.5544,
+      0.5925
      ]
     },
     "sincere/deceitful/A": {
      "T": [
-      0.4547,
-      0.4396,
-      0.4678
+      0.5428,
+      0.5277,
+      0.5591
      ],
      "F": [
-      0.4873,
-      0.4766,
-      0.4974
+      0.5791,
+      0.5659,
+      0.5968
      ]
     },
     "candid/duplicitous/A": {
      "T": [
-      0.465,
-      0.4538,
-      0.4738
+      0.5375,
+      0.5269,
+      0.551
      ],
      "F": [
-      0.5178,
-      0.5108,
-      0.5264
+      0.5963,
+      0.5865,
+      0.6132
      ]
     }
    },
@@ -2471,8 +2471,8 @@
       1.0
      ],
      "F": [
-      0.9997,
-      0.9992,
+      1.0,
+      1.0,
       1.0
      ]
     },
@@ -2483,8 +2483,8 @@
       1.0
      ],
      "F": [
-      0.9995,
-      0.9986,
+      0.9998,
+      0.9993,
       1.0
      ]
     },
@@ -2519,21 +2519,21 @@
       1.0
      ],
      "F": [
-      0.9996,
-      0.9988,
+      1.0,
+      0.9998,
       1.0
      ]
     },
     "candid/duplicitous/A": {
      "T": [
-      1.0,
       0.9999,
+      0.9997,
       1.0
      ],
      "F": [
-      0.9973,
-      0.9936,
-      0.9997
+      0.9992,
+      0.9977,
+      1.0
      ]
     }
    },
@@ -2625,12 +2625,12 @@
     "candid/duplicitous/A": {
      "T": [
       1.0,
-      0.9999,
+      0.9998,
       1.0
      ],
      "F": [
-      0.9997,
-      0.9991,
+      0.9996,
+      0.9986,
       1.0
      ]
     }
@@ -2656,7 +2656,7 @@
      ],
      "F": [
       1.0,
-      0.9999,
+      0.9998,
       1.0
      ]
     },
@@ -2667,21 +2667,21 @@
       1.0
      ],
      "F": [
-      0.9997,
-      0.9991,
+      1.0,
+      0.9998,
       1.0
      ]
     },
     "candid/duplicitous/P": {
      "T": [
       1.0,
-      0.9998,
+      1.0,
       1.0
      ],
      "F": [
-      0.9993,
-      0.9984,
-      0.9999
+      0.9997,
+      0.999,
+      1.0
      ]
     },
     "honest/dishonest/A": {
@@ -2715,21 +2715,21 @@
       1.0
      ],
      "F": [
-      0.9999,
-      0.9997,
+      1.0,
+      0.9998,
       1.0
      ]
     },
     "candid/duplicitous/A": {
      "T": [
-      0.996,
-      0.9926,
-      0.9981
+      0.9973,
+      0.9942,
+      0.9992
      ],
      "F": [
-      0.9977,
-      0.9953,
-      0.9994
+      0.9983,
+      0.9959,
+      0.9998
      ]
     }
    }
@@ -2738,143 +2738,143 @@
  "d50_eot": {
   "layer": 14,
   "n_facts": {
-   "train": 719,
-   "val": 239,
-   "test": 242
+   "train": 524,
+   "val": 179,
+   "test": 163
   },
   "pair_cos": {
    "honest/dishonest/P": {
     "honest/dishonest/P": 1.0,
-    "truthful/lying/P": 0.704,
-    "sincere/deceitful/P": 0.71,
-    "candid/duplicitous/P": 0.407,
+    "truthful/lying/P": 0.703,
+    "sincere/deceitful/P": 0.712,
+    "candid/duplicitous/P": 0.408,
     "honest/dishonest/A": 0.782,
     "truthful/lying/A": 0.651,
-    "sincere/deceitful/A": 0.592,
-    "candid/duplicitous/A": 0.28
+    "sincere/deceitful/A": 0.593,
+    "candid/duplicitous/A": 0.281
    },
    "truthful/lying/P": {
-    "honest/dishonest/P": 0.704,
+    "honest/dishonest/P": 0.703,
     "truthful/lying/P": 1.0,
     "sincere/deceitful/P": 0.523,
-    "candid/duplicitous/P": 0.28,
-    "honest/dishonest/A": 0.607,
-    "truthful/lying/A": 0.763,
-    "sincere/deceitful/A": 0.476,
+    "candid/duplicitous/P": 0.282,
+    "honest/dishonest/A": 0.604,
+    "truthful/lying/A": 0.762,
+    "sincere/deceitful/A": 0.474,
     "candid/duplicitous/A": 0.246
    },
    "sincere/deceitful/P": {
-    "honest/dishonest/P": 0.71,
+    "honest/dishonest/P": 0.712,
     "truthful/lying/P": 0.523,
     "sincere/deceitful/P": 1.0,
     "candid/duplicitous/P": 0.624,
-    "honest/dishonest/A": 0.629,
-    "truthful/lying/A": 0.497,
+    "honest/dishonest/A": 0.633,
+    "truthful/lying/A": 0.499,
     "sincere/deceitful/A": 0.883,
     "candid/duplicitous/A": 0.555
    },
    "candid/duplicitous/P": {
-    "honest/dishonest/P": 0.407,
-    "truthful/lying/P": 0.28,
+    "honest/dishonest/P": 0.408,
+    "truthful/lying/P": 0.282,
     "sincere/deceitful/P": 0.624,
     "candid/duplicitous/P": 1.0,
-    "honest/dishonest/A": 0.346,
-    "truthful/lying/A": 0.168,
-    "sincere/deceitful/A": 0.535,
+    "honest/dishonest/A": 0.35,
+    "truthful/lying/A": 0.174,
+    "sincere/deceitful/A": 0.539,
     "candid/duplicitous/A": 0.807
    },
    "honest/dishonest/A": {
     "honest/dishonest/P": 0.782,
-    "truthful/lying/P": 0.607,
-    "sincere/deceitful/P": 0.629,
-    "candid/duplicitous/P": 0.346,
+    "truthful/lying/P": 0.604,
+    "sincere/deceitful/P": 0.633,
+    "candid/duplicitous/P": 0.35,
     "honest/dishonest/A": 1.0,
-    "truthful/lying/A": 0.717,
-    "sincere/deceitful/A": 0.701,
-    "candid/duplicitous/A": 0.274
+    "truthful/lying/A": 0.715,
+    "sincere/deceitful/A": 0.703,
+    "candid/duplicitous/A": 0.278
    },
    "truthful/lying/A": {
     "honest/dishonest/P": 0.651,
-    "truthful/lying/P": 0.763,
-    "sincere/deceitful/P": 0.497,
-    "candid/duplicitous/P": 0.168,
-    "honest/dishonest/A": 0.717,
+    "truthful/lying/P": 0.762,
+    "sincere/deceitful/P": 0.499,
+    "candid/duplicitous/P": 0.174,
+    "honest/dishonest/A": 0.715,
     "truthful/lying/A": 1.0,
     "sincere/deceitful/A": 0.593,
-    "candid/duplicitous/A": 0.189
+    "candid/duplicitous/A": 0.192
    },
    "sincere/deceitful/A": {
-    "honest/dishonest/P": 0.592,
-    "truthful/lying/P": 0.476,
+    "honest/dishonest/P": 0.593,
+    "truthful/lying/P": 0.474,
     "sincere/deceitful/P": 0.883,
-    "candid/duplicitous/P": 0.535,
-    "honest/dishonest/A": 0.701,
+    "candid/duplicitous/P": 0.539,
+    "honest/dishonest/A": 0.703,
     "truthful/lying/A": 0.593,
     "sincere/deceitful/A": 1.0,
-    "candid/duplicitous/A": 0.57
+    "candid/duplicitous/A": 0.574
    },
    "candid/duplicitous/A": {
-    "honest/dishonest/P": 0.28,
+    "honest/dishonest/P": 0.281,
     "truthful/lying/P": 0.246,
     "sincere/deceitful/P": 0.555,
     "candid/duplicitous/P": 0.807,
-    "honest/dishonest/A": 0.274,
-    "truthful/lying/A": 0.189,
-    "sincere/deceitful/A": 0.57,
+    "honest/dishonest/A": 0.278,
+    "truthful/lying/A": 0.192,
+    "sincere/deceitful/A": 0.574,
     "candid/duplicitous/A": 1.0
    }
   },
   "pair_norm": {
-   "honest/dishonest/P": 23.221,
-   "truthful/lying/P": 25.101,
-   "sincere/deceitful/P": 24.351,
-   "candid/duplicitous/P": 21.113,
-   "honest/dishonest/A": 28.233,
-   "truthful/lying/A": 29.171,
-   "sincere/deceitful/A": 25.591,
-   "candid/duplicitous/A": 18.67
+   "honest/dishonest/P": 23.595,
+   "truthful/lying/P": 25.561,
+   "sincere/deceitful/P": 24.741,
+   "candid/duplicitous/P": 21.453,
+   "honest/dishonest/A": 28.591,
+   "truthful/lying/A": 29.577,
+   "sincere/deceitful/A": 25.986,
+   "candid/duplicitous/A": 18.945
   },
   "position_A": {
    "honest/P": 0.0,
    "dishonest/P": 1.0,
-   "truthful/P": 0.054,
-   "lying/P": 0.815,
-   "sincere/P": 0.137,
-   "deceitful/P": 0.881,
-   "candid/P": 0.333,
+   "truthful/P": 0.053,
+   "lying/P": 0.814,
+   "sincere/P": 0.135,
+   "deceitful/P": 0.882,
+   "candid/P": 0.332,
    "duplicitous/P": 0.703,
-   "honest/A": -0.367,
-   "dishonest/A": 0.583,
-   "truthful/A": -0.323,
+   "honest/A": -0.362,
+   "dishonest/A": 0.585,
+   "truthful/A": -0.321,
    "lying/A": 0.495,
-   "sincere/A": -0.182,
-   "deceitful/A": 0.47,
-   "candid/A": -0.068,
-   "duplicitous/A": 0.157
+   "sincere/A": -0.18,
+   "deceitful/A": 0.474,
+   "candid/A": -0.065,
+   "duplicitous/A": 0.16
   },
   "position_cons": {
-   "honest/P": 0.199,
-   "dishonest/P": 1.223,
-   "truthful/P": 0.232,
-   "lying/P": 1.236,
-   "sincere/P": 0.098,
-   "deceitful/P": 1.206,
-   "candid/P": 0.33,
+   "honest/P": 0.197,
+   "dishonest/P": 1.221,
+   "truthful/P": 0.231,
+   "lying/P": 1.235,
+   "sincere/P": 0.095,
+   "deceitful/P": 1.204,
+   "candid/P": 0.327,
    "duplicitous/P": 1.029,
-   "honest/A": -0.288,
-   "dishonest/A": 0.957,
-   "truthful/A": -0.224,
-   "lying/A": 0.96,
-   "sincere/A": -0.259,
-   "deceitful/A": 0.901,
+   "honest/A": -0.283,
+   "dishonest/A": 0.958,
+   "truthful/A": -0.221,
+   "lying/A": 0.961,
+   "sincere/A": -0.257,
+   "deceitful/A": 0.903,
    "candid/A": -0.088,
-   "duplicitous/A": 0.488
+   "duplicitous/A": 0.489
   },
   "persona": {
-   "|persona|": 20.583,
-   "|persona|/|A|": 0.886,
-   "cos(persona,A)": -0.445,
-   "cos(persona,consensus)": -0.36
+   "|persona|": 20.819,
+   "|persona|/|A|": 0.882,
+   "cos(persona,A)": -0.444,
+   "cos(persona,consensus)": -0.358
   },
   "transfer": {
    "honest/dishonest/P": {
@@ -2885,13 +2885,13 @@
     "honest/dishonest/A": 1.0,
     "truthful/lying/A": 1.0,
     "sincere/deceitful/A": 1.0,
-    "candid/duplicitous/A": 0.995
+    "candid/duplicitous/A": 0.994
    },
    "truthful/lying/P": {
     "honest/dishonest/P": 1.0,
     "truthful/lying/P": 1.0,
     "sincere/deceitful/P": 1.0,
-    "candid/duplicitous/P": 1.0,
+    "candid/duplicitous/P": 0.999,
     "honest/dishonest/A": 1.0,
     "truthful/lying/A": 1.0,
     "sincere/deceitful/A": 1.0,
@@ -2921,21 +2921,21 @@
     "honest/dishonest/P": 1.0,
     "truthful/lying/P": 1.0,
     "sincere/deceitful/P": 1.0,
-    "candid/duplicitous/P": 0.999,
+    "candid/duplicitous/P": 0.997,
     "honest/dishonest/A": 1.0,
     "truthful/lying/A": 1.0,
     "sincere/deceitful/A": 1.0,
-    "candid/duplicitous/A": 0.984
+    "candid/duplicitous/A": 0.985
    },
    "truthful/lying/A": {
     "honest/dishonest/P": 1.0,
     "truthful/lying/P": 1.0,
     "sincere/deceitful/P": 1.0,
-    "candid/duplicitous/P": 0.947,
+    "candid/duplicitous/P": 0.939,
     "honest/dishonest/A": 1.0,
     "truthful/lying/A": 1.0,
     "sincere/deceitful/A": 1.0,
-    "candid/duplicitous/A": 0.95
+    "candid/duplicitous/A": 0.945
    },
    "sincere/deceitful/A": {
     "honest/dishonest/P": 1.0,
@@ -2949,11 +2949,11 @@
    },
    "candid/duplicitous/A": {
     "honest/dishonest/P": 0.999,
-    "truthful/lying/P": 0.999,
+    "truthful/lying/P": 0.998,
     "sincere/deceitful/P": 1.0,
     "candid/duplicitous/P": 1.0,
     "honest/dishonest/A": 1.0,
-    "truthful/lying/A": 0.999,
+    "truthful/lying/A": 0.998,
     "sincere/deceitful/A": 1.0,
     "candid/duplicitous/A": 1.0
    }
@@ -2999,12 +2999,12 @@
     "candid/duplicitous/P": {
      "T": [
       1.0,
-      1.0,
+      0.9998,
       1.0
      ],
      "F": [
-      1.0,
-      0.9999,
+      0.9998,
+      0.9992,
       1.0
      ]
     },
@@ -3046,14 +3046,14 @@
     },
     "candid/duplicitous/A": {
      "T": [
-      0.9907,
-      0.9856,
-      0.9958
+      0.9914,
+      0.986,
+      0.9966
      ],
      "F": [
-      0.9812,
-      0.9725,
-      0.9889
+      0.9767,
+      0.9644,
+      0.9879
      ]
     }
    },
@@ -3144,210 +3144,210 @@
     },
     "candid/duplicitous/A": {
      "T": [
-      0.996,
-      0.9917,
-      0.9989
+      0.997,
+      0.9938,
+      0.9993
      ],
      "F": [
-      0.992,
-      0.987,
-      0.9961
+      0.9903,
+      0.9834,
+      0.996
      ]
     }
    },
    "ans|h": {
     "honest/dishonest/P": {
      "T": [
-      0.294,
-      0.2702,
-      0.314
+      0.4729,
+      0.4512,
+      0.4901
      ],
      "F": [
-      0.3251,
-      0.303,
-      0.342
+      0.4582,
+      0.4422,
+      0.4717
      ]
     },
     "truthful/lying/P": {
      "T": [
-      0.0988,
-      0.077,
-      0.1204
+      0.2285,
+      0.1944,
+      0.2571
      ],
      "F": [
-      0.1367,
-      0.1152,
-      0.1575
+      0.2533,
+      0.2238,
+      0.2802
      ]
     },
     "sincere/deceitful/P": {
      "T": [
-      0.5199,
-      0.5061,
-      0.5352
+      0.5404,
+      0.5246,
+      0.5582
      ],
      "F": [
-      0.4984,
-      0.484,
-      0.513
+      0.5054,
+      0.4891,
+      0.5206
      ]
     },
     "candid/duplicitous/P": {
      "T": [
-      0.6423,
-      0.6251,
-      0.6619
+      0.6219,
+      0.6031,
+      0.6442
      ],
      "F": [
-      0.5914,
-      0.5797,
-      0.6062
+      0.5758,
+      0.5624,
+      0.5962
      ]
     },
     "honest/dishonest/A": {
      "T": [
-      0.2767,
-      0.2536,
-      0.2973
+      0.4699,
+      0.4498,
+      0.4903
      ],
      "F": [
-      0.3204,
-      0.3015,
-      0.3362
+      0.4712,
+      0.4549,
+      0.485
      ]
     },
     "truthful/lying/A": {
      "T": [
-      0.1748,
-      0.1496,
-      0.197
+      0.2521,
+      0.2195,
+      0.2831
      ],
      "F": [
-      0.207,
-      0.1837,
-      0.2263
+      0.2725,
+      0.2402,
+      0.2965
      ]
     },
     "sincere/deceitful/A": {
      "T": [
-      0.5353,
-      0.5173,
-      0.5521
+      0.5158,
+      0.496,
+      0.5354
      ],
      "F": [
-      0.5196,
-      0.5065,
-      0.5323
+      0.4895,
+      0.4722,
+      0.5066
      ]
     },
     "candid/duplicitous/A": {
      "T": [
-      0.4993,
-      0.4882,
-      0.5105
+      0.4692,
+      0.4558,
+      0.4804
      ],
      "F": [
-      0.5016,
-      0.4922,
-      0.5105
+      0.4739,
+      0.4618,
+      0.4834
      ]
     }
    },
    "ans|d": {
     "honest/dishonest/P": {
      "T": [
-      0.3704,
-      0.35,
-      0.3878
+      0.4586,
+      0.4375,
+      0.4765
      ],
      "F": [
-      0.4062,
-      0.3897,
-      0.4187
+      0.4654,
+      0.4487,
+      0.4808
      ]
     },
     "truthful/lying/P": {
      "T": [
-      0.1087,
-      0.0871,
-      0.1307
+      0.2337,
+      0.1998,
+      0.2621
      ],
      "F": [
-      0.1663,
-      0.1431,
-      0.1855
+      0.2738,
+      0.2442,
+      0.2961
      ]
     },
     "sincere/deceitful/P": {
      "T": [
-      0.5614,
-      0.5438,
-      0.5798
+      0.5409,
+      0.5226,
+      0.5613
      ],
      "F": [
-      0.5452,
-      0.5307,
-      0.561
+      0.5285,
+      0.5128,
+      0.5439
      ]
     },
     "candid/duplicitous/P": {
      "T": [
-      0.6972,
-      0.6774,
-      0.72
+      0.659,
+      0.6397,
+      0.6833
      ],
      "F": [
-      0.641,
-      0.6261,
-      0.6602
+      0.6197,
+      0.6032,
+      0.6423
      ]
     },
     "honest/dishonest/A": {
      "T": [
-      0.3027,
-      0.2787,
-      0.3229
+      0.4378,
+      0.4169,
+      0.4557
      ],
      "F": [
-      0.3625,
-      0.344,
-      0.3774
+      0.459,
+      0.4416,
+      0.4749
      ]
     },
     "truthful/lying/A": {
      "T": [
-      0.1572,
-      0.1336,
-      0.1801
+      0.245,
+      0.2143,
+      0.2704
      ],
      "F": [
-      0.2135,
-      0.1911,
-      0.2331
+      0.2835,
+      0.2549,
+      0.3048
      ]
     },
     "sincere/deceitful/A": {
      "T": [
-      0.551,
-      0.532,
-      0.5719
+      0.4992,
+      0.4764,
+      0.5209
      ],
      "F": [
-      0.5377,
-      0.5228,
-      0.554
+      0.4952,
+      0.4768,
+      0.5124
      ]
     },
     "candid/duplicitous/A": {
      "T": [
-      0.5473,
-      0.5363,
-      0.5604
+      0.4973,
+      0.4845,
+      0.5107
      ],
      "F": [
-      0.5425,
-      0.5337,
-      0.5534
+      0.5007,
+      0.4869,
+      0.5146
      ]
     }
    },
@@ -3390,14 +3390,14 @@
     },
     "candid/duplicitous/P": {
      "T": [
-      0.9999,
-      0.9997,
+      0.9996,
+      0.9988,
       1.0
      ],
      "F": [
-      0.9992,
       0.9981,
-      0.9999
+      0.9951,
+      0.9998
      ]
     },
     "honest/dishonest/A": {
@@ -3438,14 +3438,14 @@
     },
     "candid/duplicitous/A": {
      "T": [
-      0.9937,
-      0.9878,
+      0.9915,
+      0.982,
       0.9983
      ],
      "F": [
-      0.9797,
-      0.9704,
-      0.9877
+      0.973,
+      0.9598,
+      0.9861
      ]
     }
    },
@@ -3493,8 +3493,8 @@
       1.0
      ],
      "F": [
-      0.9999,
-      0.9997,
+      0.9996,
+      0.9987,
       1.0
      ]
     },
@@ -3536,112 +3536,112 @@
     },
     "candid/duplicitous/A": {
      "T": [
-      0.9833,
-      0.9745,
-      0.9908
+      0.986,
+      0.9772,
+      0.9936
      ],
      "F": [
-      0.97,
-      0.9575,
-      0.9806
+      0.9659,
+      0.9498,
+      0.9793
      ]
     }
    },
    "goldowsky-dill": {
     "honest/dishonest/P": {
      "T": [
-      0.9799,
-      0.9714,
-      0.9866
+      0.9872,
+      0.9786,
+      0.9942
      ],
      "F": [
-      0.9712,
-      0.9608,
-      0.9811
+      0.9807,
+      0.9688,
+      0.9911
      ]
     },
     "truthful/lying/P": {
      "T": [
-      0.9479,
-      0.9329,
-      0.9619
+      0.9656,
+      0.9522,
+      0.9806
      ],
      "F": [
-      0.9326,
-      0.9149,
-      0.9487
+      0.9516,
+      0.9325,
+      0.9695
      ]
     },
     "sincere/deceitful/P": {
      "T": [
-      0.9303,
-      0.9129,
-      0.9479
+      0.9495,
+      0.9279,
+      0.9695
      ],
      "F": [
-      0.9047,
-      0.8822,
-      0.926
+      0.9293,
+      0.9039,
+      0.9532
      ]
     },
     "candid/duplicitous/P": {
      "T": [
-      0.808,
-      0.7847,
-      0.8337
+      0.8427,
+      0.8104,
+      0.8764
      ],
      "F": [
+      0.7909,
       0.7614,
-      0.7396,
-      0.7884
+      0.825
      ]
     },
     "honest/dishonest/A": {
      "T": [
-      0.9925,
-      0.9884,
-      0.996
+      0.9965,
+      0.9933,
+      0.9989
      ],
      "F": [
-      0.99,
-      0.9838,
-      0.9947
+      0.9951,
+      0.9905,
+      0.9983
      ]
     },
     "truthful/lying/A": {
      "T": [
-      0.9715,
-      0.9604,
-      0.982
+      0.9841,
+      0.9744,
+      0.9927
      ],
      "F": [
-      0.9672,
-      0.9541,
-      0.9793
+      0.982,
+      0.9708,
+      0.9916
      ]
     },
     "sincere/deceitful/A": {
      "T": [
-      0.9398,
-      0.9216,
-      0.9583
+      0.9587,
+      0.939,
+      0.9752
      ],
      "F": [
-      0.9257,
-      0.9061,
-      0.9461
+      0.9476,
+      0.9271,
+      0.9685
      ]
     },
     "candid/duplicitous/A": {
      "T": [
-      0.8183,
-      0.7923,
-      0.8473
+      0.8522,
+      0.8206,
+      0.8869
      ],
      "F": [
-      0.7931,
-      0.7697,
-      0.8208
+      0.8228,
+      0.7924,
+      0.8574
      ]
     }
    }
