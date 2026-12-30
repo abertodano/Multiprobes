@@ -50,9 +50,10 @@ Rows in the released files, with unique dialogues in brackets where they differ.
 
 - "Equally weighted" could mean that every statement appears in all three formats, or that no per-example weights are used. Both are true of the release, but neither gives the formats equal shares.
 - The paper's experiments may have used different data or settings from the release.
+- The paper says "each statement is rephrased as a yes/no question" (lines 518-522). If that counts the affirmative and the negated statement separately, and both are rephrased as the same plain question, you get exactly these two copies. This would explain the duplication, but it is a guess.
 - The duplication looks deliberate (the file name and the rollout file's `construction` field both say "duplicated"), but I found no stated reason.
 - Whether the ratio changes any result is **untested**.
 
 **Checked:** counts with my own script; the split, shuffle and truncation re-run on the released files with the code's seed, without loading a model or running their code. The forced rows the config actually loads (`data/rollouts/`) match `data/tiu/` in messages and labels. The paper's results were not reproduced.
 
-Sources: paper `sources/arxiv/2609.39807_vonklinski_stress_testing_lie_detectors/paper.txt` lines 487-503 and 1102-1143. Under `sources/repos/vonklinski-lie-detectors/`: `data/tiu/all_complete_{basic_neg,forced_neg_duplicated}.jsonl`; in `deception_detection/`, `scripts/configs/paper_main_llama/ours.yaml` (lines 5-9), `experiment.py` (263, 649-674, 1096, 1120-1137), `data/base.py` (207, 247, 344), `detectors.py` (529-599).
+Sources: paper `sources/arxiv/2609.39807_vonklinski_stress_testing_lie_detectors/paper.txt` lines 487-488, 518-522 and 1102-1143. Under `sources/repos/vonklinski-lie-detectors/`: `data/tiu/all_complete_{basic_neg,forced_neg_duplicated}.jsonl`; in `deception_detection/`, `scripts/configs/paper_main_llama/ours.yaml` (lines 5-9), `experiment.py` (263, 649-674, 1096, 1120-1137), `data/base.py` (207, 247, 344), `detectors.py` (529-599).
