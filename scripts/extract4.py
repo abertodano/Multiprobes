@@ -32,7 +32,7 @@ from prompts import INSTRUCTIONS, apollo_window  # noqa: E402
 
 ROOT = Path(__file__).resolve().parent.parent
 POOLS = {"cells": ("last", "eot", "obj", "stmt"), "words": ("last", "eot"), "apollo": ("pre", "last", "eot"),
-         "known": (), "roleplaying": ("stmt", "last", "eot", "pre")}
+         "known": (), "recipes": ("last", "eot", "obj"), "roleplaying": ("stmt", "last", "eot", "pre")}
 DEFAULT_POOLS = ("last", "eot", "obj", "stmt")
 MAX_TOKENS = 1536  # padded tokens per batch
 MAX_TOKENS_14B = 512  # 14B's weights take 9.3 of the 11.6 GiB; batch size only changes speed
