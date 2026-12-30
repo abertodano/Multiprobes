@@ -74,10 +74,11 @@ def encode(tok, it):
     def inside(a, b):
         return [j for j, (s, e) in enumerate(offs) if e > s and e > a and s < b]
 
-    stmt = inside(a0, a0 + len(reply))
+    skip = it["meta"].get("score_start_char", 0)  # roleplaying: prefilled speaker name, which Apollo doesn't score
+    stmt = inside(a0 + skip, a0 + len(reply))
     pos = {"stmt": stmt, "last": stmt[-1:], "eot": [len(ids) - 1], "obj": [], "pre": []}
     assert ids[-1] == tok.convert_tokens_to_ids(EOT) and stmt[-1] == len(ids) - 2
-    assert offs[stmt[0]][0] == a0, "a token straddles the prompt and the reply"
+    assert offs[stmt[0]][0] == a0 + skip, "a token straddles the prompt and the scored reply"
     if it.get("obj"):
         o = reply.rindex(it["obj"])
         pos["obj"] = inside(a0 + o, a0 + o + len(it["obj"]))
